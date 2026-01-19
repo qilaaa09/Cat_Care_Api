@@ -1,0 +1,2601 @@
+Animal_Type,Symptom_1,Symptom_2,Symptom_3,Symptom_4,Duration,Disease_Prediction
+Cat,Vomiting,Fever,,,2 weeks,Feline Panleukopenia
+Cat,Skin Lesions,Vomiting,Fever,Excessive Thirst,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,5 days,Feline Panleukopenia
+Cat,Fever,Scratching,Vomiting,,6 days,Feline Panleukopenia
+Cat,Coughing,Vomiting,Fever,Scratching,6 days,Feline Panleukopenia
+Cat,Vomiting,Lethargy,Fever,,6 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,6 days,Feline Panleukopenia
+Cat,Fever,Skin Lesions,Abdominal Pain,Vomiting,1 week,Feline Panleukopenia
+Cat,Vomiting,Jaundice,Eye Discharge,Fever,2 weeks,Feline Panleukopenia
+Cat,Diarrhea,Coughing,Vomiting,Fever,2 days,Feline Panleukopenia
+Cat,Lethargy,Fever,Vomiting,,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Diarrhea,Lethargy,Fever,1 month,Feline Panleukopenia
+Cat,Drooling,Vomiting,Bad Breath,Fever,3 days,Feline Panleukopenia
+Cat,Sneezing,Vomiting,Fever,,1 day,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 week,Feline Panleukopenia
+Cat,Fever,Sneezing,Jaundice,Vomiting,2 days,Feline Panleukopenia
+Cat,Vomiting,Abdominal Pain,Fever,Frequent Urination,3 days,Feline Panleukopenia
+Cat,Coughing,Vomiting,Fever,,1 week,Feline Panleukopenia
+Cat,Vomiting,Diarrhea,Fever,,4 days,Feline Panleukopenia
+Cat,Jaundice,Fever,Red Eyes,Vomiting,1 week,Feline Panleukopenia
+Cat,Fever,Scratching,Abdominal Pain,Vomiting,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,3 days,Feline Panleukopenia
+Cat,Itching,Fever,Vomiting,,4 days,Feline Panleukopenia
+Cat,Eye Discharge,Fever,Vomiting,Sneezing,1 day,Feline Panleukopenia
+Cat,Red Eyes,Fever,Skin Lesions,Vomiting,2 days,Feline Panleukopenia
+Cat,Vomiting,Red Eyes,Fever,,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 day,Feline Panleukopenia
+Cat,Fever,Vomiting,Red Eyes,,1 week,Feline Panleukopenia
+Cat,Vomiting,Fever,,,2 weeks,Feline Panleukopenia
+Cat,Fever,Sneezing,Vomiting,,3 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,5 days,Feline Panleukopenia
+Cat,Vomiting,Weight Loss,Fever,,5 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 month,Feline Panleukopenia
+Cat,Vomiting,Fever,Drooling,,4 days,Feline Panleukopenia
+Cat,Vomiting,Fever,Bad Breath,Diarrhea,4 days,Feline Panleukopenia
+Cat,Vomiting,Hair Loss,Loss of Appetite,Fever,4 days,Feline Panleukopenia
+Cat,Coughing,Vomiting,Fever,Bad Breath,3 days,Feline Panleukopenia
+Cat,Coughing,Excessive Thirst,Vomiting,Fever,1 week,Feline Panleukopenia
+Cat,Fever,Eye Discharge,Vomiting,,5 days,Feline Panleukopenia
+Cat,Vomiting,Itching,Fever,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,Hair Loss,,6 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 week,Feline Panleukopenia
+Cat,Vomiting,Itching,Abdominal Pain,Fever,1 week,Feline Panleukopenia
+Cat,Vomiting,Fever,,,2 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,2 weeks,Feline Panleukopenia
+Cat,Fever,Lethargy,Frequent Urination,Vomiting,6 days,Feline Panleukopenia
+Cat,Abdominal Pain,Fever,Sneezing,Vomiting,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Drooling,Fever,,1 week,Feline Panleukopenia
+Cat,Vomiting,Fever,Drooling,Frequent Urination,3 days,Feline Panleukopenia
+Cat,Skin Lesions,Vomiting,Fever,,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Frequent Urination,Red Eyes,5 days,Feline Panleukopenia
+Cat,Sneezing,Vomiting,Fever,,6 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Lethargy,,4 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,3 days,Feline Panleukopenia
+Cat,Vomiting,Eye Discharge,Skin Lesions,Fever,5 days,Feline Panleukopenia
+Cat,Fever,Drooling,Vomiting,,3 days,Feline Panleukopenia
+Cat,Weight Loss,Vomiting,Fever,,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 week,Feline Panleukopenia
+Cat,Fever,Excessive Thirst,Vomiting,,5 days,Feline Panleukopenia
+Cat,Vomiting,Fever,Skin Lesions,,6 days,Feline Panleukopenia
+Cat,Red Eyes,Fever,Vomiting,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,,,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Red Eyes,,2 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 week,Feline Panleukopenia
+Cat,Fever,Loss of Appetite,Vomiting,Bad Breath,5 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,3 days,Feline Panleukopenia
+Cat,Abdominal Pain,Vomiting,Fever,,6 days,Feline Panleukopenia
+Cat,Fever,Red Eyes,Vomiting,Abdominal Pain,1 day,Feline Panleukopenia
+Cat,Vomiting,Hair Loss,Fever,,1 week,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 day,Feline Panleukopenia
+Cat,Vomiting,Drooling,Fever,Weight Loss,6 days,Feline Panleukopenia
+Cat,Fever,Diarrhea,Vomiting,,1 month,Feline Panleukopenia
+Cat,Fever,Drooling,Vomiting,Abdominal Pain,4 days,Feline Panleukopenia
+Cat,Lethargy,Vomiting,Fever,,1 week,Feline Panleukopenia
+Cat,Diarrhea,Fever,Vomiting,Bad Breath,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 days,Feline Panleukopenia
+Cat,Fever,Excessive Thirst,Vomiting,Sneezing,4 days,Feline Panleukopenia
+Cat,Sneezing,Vomiting,Fever,Skin Lesions,1 week,Feline Panleukopenia
+Cat,Excessive Thirst,Fever,Hair Loss,Vomiting,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Weight Loss,,5 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,5 days,Feline Panleukopenia
+Cat,Itching,Fever,Vomiting,,2 days,Feline Panleukopenia
+Cat,Weight Loss,Fever,Vomiting,,1 week,Feline Panleukopenia
+Cat,Vomiting,Coughing,Fever,Eye Discharge,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Fever,Skin Lesions,,2 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 month,Feline Panleukopenia
+Cat,Vomiting,Loss of Appetite,Fever,Hair Loss,1 week,Feline Panleukopenia
+Cat,Vomiting,Abdominal Pain,Fever,,1 month,Feline Panleukopenia
+Cat,Skin Lesions,Vomiting,Fever,Jaundice,1 day,Feline Panleukopenia
+Cat,Itching,Vomiting,Lethargy,Fever,1 week,Feline Panleukopenia
+Cat,Fever,Weight Loss,Drooling,Vomiting,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,4 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 day,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 month,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 week,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 days,Feline Panleukopenia
+Cat,Sneezing,Vomiting,Fever,Eye Discharge,6 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,2 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,6 days,Feline Panleukopenia
+Cat,Itching,Fever,Excessive Thirst,Vomiting,3 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 weeks,Feline Panleukopenia
+Cat,Diarrhea,Vomiting,Sneezing,Fever,4 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,5 days,Feline Panleukopenia
+Cat,Red Eyes,Loss of Appetite,Fever,Vomiting,5 days,Feline Panleukopenia
+Cat,Vomiting,Eye Discharge,Coughing,Fever,1 week,Feline Panleukopenia
+Cat,Fever,Vomiting,Bad Breath,Hair Loss,1 month,Feline Panleukopenia
+Cat,Fever,Vomiting,,,3 days,Feline Panleukopenia
+Cat,Fever,Coughing,Vomiting,,4 days,Feline Panleukopenia
+Cat,Fever,Hair Loss,Drooling,Vomiting,1 day,Feline Panleukopenia
+Cat,Excessive Thirst,Fever,Vomiting,,1 month,Feline Panleukopenia
+Cat,Vomiting,Fever,,,3 days,Feline Panleukopenia
+Cat,Jaundice,Vomiting,Skin Lesions,Fever,1 month,Feline Panleukopenia
+Cat,Hair Loss,Fever,Vomiting,,3 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Jaundice,Scratching,2 days,Feline Panleukopenia
+Cat,Frequent Urination,Vomiting,Excessive Thirst,Fever,4 days,Feline Panleukopenia
+Cat,Vomiting,Eye Discharge,Fever,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,Jaundice,Excessive Thirst,3 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Loss of Appetite,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,Abdominal Pain,,1 week,Feline Panleukopenia
+Cat,Fever,Vomiting,,,5 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Drooling,Fever,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,Frequent Urination,Skin Lesions,1 day,Feline Panleukopenia
+Cat,Weight Loss,Vomiting,Fever,,2 days,Feline Panleukopenia
+Cat,Vomiting,Loss of Appetite,Fever,,4 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Abdominal Pain,,6 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,3 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Loss of Appetite,,3 days,Feline Panleukopenia
+Cat,Lethargy,Fever,Vomiting,,2 days,Feline Panleukopenia
+Cat,Bad Breath,Fever,Vomiting,,1 day,Feline Panleukopenia
+Cat,Jaundice,Skin Lesions,Fever,Vomiting,1 day,Feline Panleukopenia
+Cat,Vomiting,Fever,Eye Discharge,Lethargy,2 weeks,Feline Panleukopenia
+Cat,Fever,Hair Loss,Vomiting,Coughing,4 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,5 days,Feline Panleukopenia
+Cat,Vomiting,Frequent Urination,Fever,,1 month,Feline Panleukopenia
+Cat,Skin Lesions,Frequent Urination,Vomiting,Fever,1 week,Feline Panleukopenia
+Cat,Frequent Urination,Vomiting,Fever,Hair Loss,1 day,Feline Panleukopenia
+Cat,Abdominal Pain,Coughing,Fever,Vomiting,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,3 days,Feline Panleukopenia
+Cat,Fever,Drooling,Vomiting,Red Eyes,2 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 month,Feline Panleukopenia
+Cat,Sneezing,Fever,Vomiting,,1 week,Feline Panleukopenia
+Cat,Vomiting,Loss of Appetite,Fever,,1 week,Feline Panleukopenia
+Cat,Fever,Vomiting,,,5 days,Feline Panleukopenia
+Cat,Scratching,Vomiting,Fever,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 day,Feline Panleukopenia
+Cat,Skin Lesions,Vomiting,Fever,,3 days,Feline Panleukopenia
+Cat,Drooling,Vomiting,Fever,,2 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Excessive Thirst,,1 month,Feline Panleukopenia
+Cat,Fever,Vomiting,Frequent Urination,,6 days,Feline Panleukopenia
+Cat,Vomiting,Loss of Appetite,Fever,,1 day,Feline Panleukopenia
+Cat,Fever,Vomiting,Abdominal Pain,,1 month,Feline Panleukopenia
+Cat,Vomiting,Fever,Coughing,Abdominal Pain,1 month,Feline Panleukopenia
+Cat,Fever,Vomiting,Scratching,,2 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 day,Feline Panleukopenia
+Cat,Scratching,Vomiting,Fever,,6 days,Feline Panleukopenia
+Cat,Vomiting,Jaundice,Fever,,1 day,Feline Panleukopenia
+Cat,Vomiting,Weight Loss,Fever,,1 day,Feline Panleukopenia
+Cat,Itching,Vomiting,Fever,,2 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 day,Feline Panleukopenia
+Cat,Drooling,Fever,Vomiting,,4 days,Feline Panleukopenia
+Cat,Diarrhea,Fever,Vomiting,,5 days,Feline Panleukopenia
+Cat,Eye Discharge,Vomiting,Fever,,5 days,Feline Panleukopenia
+Cat,Sneezing,Jaundice,Fever,Vomiting,1 week,Feline Panleukopenia
+Cat,Frequent Urination,Coughing,Vomiting,Fever,4 days,Feline Panleukopenia
+Cat,Fever,Vomiting,Skin Lesions,,1 month,Feline Panleukopenia
+Cat,Fever,Weight Loss,Vomiting,,1 month,Feline Panleukopenia
+Cat,Vomiting,Diarrhea,Fever,,1 week,Feline Panleukopenia
+Cat,Fever,Skin Lesions,Vomiting,,6 days,Feline Panleukopenia
+Cat,Fever,Lethargy,Scratching,Vomiting,2 weeks,Feline Panleukopenia
+Cat,Abdominal Pain,Vomiting,Diarrhea,Fever,6 days,Feline Panleukopenia
+Cat,Diarrhea,Bad Breath,Fever,Vomiting,2 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,5 days,Feline Panleukopenia
+Cat,Frequent Urination,Fever,Sneezing,Vomiting,2 weeks,Feline Panleukopenia
+Cat,Bad Breath,Fever,Abdominal Pain,Vomiting,6 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 weeks,Feline Panleukopenia
+Cat,Fever,Vomiting,,,1 day,Feline Panleukopenia
+Cat,Vomiting,Scratching,Fever,,3 days,Feline Panleukopenia
+Cat,Fever,Diarrhea,Vomiting,,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,,,6 days,Feline Panleukopenia
+Cat,Excessive Thirst,Vomiting,Fever,,1 week,Feline Panleukopenia
+Cat,Fever,Vomiting,Scratching,Weight Loss,1 day,Feline Panleukopenia
+Cat,Jaundice,Fever,Vomiting,,1 week,Feline Panleukopenia
+Cat,Vomiting,Fever,,,6 days,Feline Panleukopenia
+Cat,Vomiting,Fever,Hair Loss,,5 days,Feline Panleukopenia
+Cat,Fever,Vomiting,,,2 weeks,Feline Panleukopenia
+Cat,Vomiting,Fever,,,1 day,Feline Panleukopenia
+Cat,Fever,Bad Breath,Diarrhea,Vomiting,4 days,Feline Panleukopenia
+Cat,Scratching,Vomiting,Fever,,4 days,Feline Panleukopenia
+Cat,Red Eyes,Vomiting,Fever,,1 month,Feline Panleukopenia
+Cat,Vomiting,Fever,Hair Loss,,2 days,Feline Panleukopenia
+Cat,Vomiting,Lethargy,Fever,,1 day,Feline Panleukopenia
+Cat,Hair Loss,Fever,Vomiting,,2 days,Feline Panleukopenia
+Cat,Weight Loss,Red Eyes,Fever,Vomiting,4 days,Feline Panleukopenia
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Scratching,Coughing,Red Eyes,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Lethargy,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Excessive Thirst,Bad Breath,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Coughing,Vomiting,Itching,Sneezing,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Red Eyes,Hair Loss,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,5 days,Feline Upper Respiratory Infection
+Cat,Abdominal Pain,Sneezing,Coughing,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Loss of Appetite,Vomiting,Coughing,4 days,Feline Upper Respiratory Infection
+Cat,Lethargy,Coughing,Sneezing,,6 days,Feline Upper Respiratory Infection
+Cat,Lethargy,Fever,Sneezing,Coughing,1 day,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Eye Discharge,,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Itching,Eye Discharge,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Weight Loss,Coughing,Sneezing,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 week,Feline Upper Respiratory Infection
+Cat,Drooling,Sneezing,Vomiting,Coughing,1 week,Feline Upper Respiratory Infection
+Cat,Red Eyes,Sneezing,Coughing,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Vomiting,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Hair Loss,Coughing,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,6 days,Feline Upper Respiratory Infection
+Cat,Drooling,Coughing,Sneezing,Bad Breath,6 days,Feline Upper Respiratory Infection
+Cat,Weight Loss,Sneezing,Skin Lesions,Coughing,2 weeks,Feline Upper Respiratory Infection
+Cat,Hair Loss,Diarrhea,Sneezing,Coughing,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Skin Lesions,Sneezing,,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,4 days,Feline Upper Respiratory Infection
+Cat,Red Eyes,Skin Lesions,Sneezing,Coughing,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Fever,Coughing,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 days,Feline Upper Respiratory Infection
+Cat,Skin Lesions,Coughing,Sneezing,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Eye Discharge,Coughing,Loss of Appetite,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 days,Feline Upper Respiratory Infection
+Cat,Red Eyes,Sneezing,Frequent Urination,Coughing,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 day,Feline Upper Respiratory Infection
+Cat,Coughing,Weight Loss,Abdominal Pain,Sneezing,1 day,Feline Upper Respiratory Infection
+Cat,Coughing,Scratching,Sneezing,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Jaundice,Sneezing,Eye Discharge,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 days,Feline Upper Respiratory Infection
+Cat,Vomiting,Sneezing,Coughing,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Scratching,Loss of Appetite,Sneezing,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Hair Loss,Sneezing,Lethargy,Coughing,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Fever,Coughing,Red Eyes,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Bad Breath,,3 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 month,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Scratching,Coughing,Eye Discharge,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Eye Discharge,Vomiting,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Diarrhea,Fever,Sneezing,Coughing,4 days,Feline Upper Respiratory Infection
+Cat,Eye Discharge,Diarrhea,Sneezing,Coughing,4 days,Feline Upper Respiratory Infection
+Cat,Lethargy,Coughing,Sneezing,,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Drooling,,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Weight Loss,Coughing,Sneezing,Hair Loss,2 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,4 days,Feline Upper Respiratory Infection
+Cat,Scratching,Coughing,Sneezing,,1 day,Feline Upper Respiratory Infection
+Cat,Abdominal Pain,Sneezing,Coughing,Skin Lesions,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Jaundice,Sneezing,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Frequent Urination,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Itching,,3 days,Feline Upper Respiratory Infection
+Cat,Diarrhea,Coughing,Sneezing,Bad Breath,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Drooling,Fever,6 days,Feline Upper Respiratory Infection
+Cat,Abdominal Pain,Sneezing,Coughing,Lethargy,1 month,Feline Upper Respiratory Infection
+Cat,Excessive Thirst,Sneezing,Coughing,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Red Eyes,Sneezing,,1 month,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Frequent Urination,,3 days,Feline Upper Respiratory Infection
+Cat,Loss of Appetite,Coughing,Red Eyes,Sneezing,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Excessive Thirst,Coughing,Vomiting,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Jaundice,Frequent Urination,Coughing,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Red Eyes,Sneezing,,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,4 days,Feline Upper Respiratory Infection
+Cat,Red Eyes,Jaundice,Coughing,Sneezing,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Drooling,,3 days,Feline Upper Respiratory Infection
+Cat,Drooling,Coughing,Sneezing,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Frequent Urination,Coughing,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Itching,Sneezing,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Excessive Thirst,Diarrhea,2 weeks,Feline Upper Respiratory Infection
+Cat,Lethargy,Coughing,Sneezing,,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Red Eyes,Sneezing,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Drooling,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 month,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Weight Loss,Coughing,Loss of Appetite,4 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Loss of Appetite,Coughing,Skin Lesions,Sneezing,3 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Fever,,2 weeks,Feline Upper Respiratory Infection
+Cat,Bad Breath,Hair Loss,Coughing,Sneezing,4 days,Feline Upper Respiratory Infection
+Cat,Drooling,Coughing,Sneezing,,3 days,Feline Upper Respiratory Infection
+Cat,Coughing,Abdominal Pain,Sneezing,Bad Breath,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Lethargy,Coughing,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Scratching,Sneezing,Abdominal Pain,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Bad Breath,Loss of Appetite,Coughing,2 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Hair Loss,Coughing,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Excessive Thirst,Coughing,Hair Loss,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Lethargy,Sneezing,Coughing,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Itching,Excessive Thirst,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Red Eyes,Hair Loss,Sneezing,1 day,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Frequent Urination,Loss of Appetite,Sneezing,3 days,Feline Upper Respiratory Infection
+Cat,Weight Loss,Sneezing,Coughing,,2 weeks,Feline Upper Respiratory Infection
+Cat,Weight Loss,Coughing,Sneezing,,2 weeks,Feline Upper Respiratory Infection
+Cat,Red Eyes,Sneezing,Coughing,,1 day,Feline Upper Respiratory Infection
+Cat,Drooling,Coughing,Sneezing,,5 days,Feline Upper Respiratory Infection
+Cat,Skin Lesions,Coughing,Sneezing,,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Itching,Coughing,Hair Loss,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Vomiting,Sneezing,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Hair Loss,Fever,Coughing,2 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Fever,,3 days,Feline Upper Respiratory Infection
+Cat,Vomiting,Sneezing,Coughing,Red Eyes,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Abdominal Pain,Coughing,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Itching,Coughing,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Itching,Coughing,Vomiting,Sneezing,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 days,Feline Upper Respiratory Infection
+Cat,Itching,Sneezing,Abdominal Pain,Coughing,4 days,Feline Upper Respiratory Infection
+Cat,Itching,Sneezing,Coughing,Diarrhea,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Drooling,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Diarrhea,Eye Discharge,Sneezing,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Diarrhea,,3 days,Feline Upper Respiratory Infection
+Cat,Lethargy,Coughing,Sneezing,Itching,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,2 weeks,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Diarrhea,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Fever,Jaundice,Sneezing,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Bad Breath,Sneezing,Coughing,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 days,Feline Upper Respiratory Infection
+Cat,Vomiting,Coughing,Sneezing,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Diarrhea,Coughing,Skin Lesions,Sneezing,6 days,Feline Upper Respiratory Infection
+Cat,Skin Lesions,Sneezing,Coughing,Bad Breath,1 week,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,6 days,Feline Upper Respiratory Infection
+Cat,Diarrhea,Coughing,Sneezing,Scratching,3 days,Feline Upper Respiratory Infection
+Cat,Vomiting,Sneezing,Coughing,,5 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,6 days,Feline Upper Respiratory Infection
+Cat,Red Eyes,Jaundice,Sneezing,Coughing,6 days,Feline Upper Respiratory Infection
+Cat,Coughing,Excessive Thirst,Eye Discharge,Sneezing,5 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,Abdominal Pain,Excessive Thirst,3 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,Skin Lesions,,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,5 days,Feline Upper Respiratory Infection
+Cat,Hair Loss,Loss of Appetite,Sneezing,Coughing,1 month,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Jaundice,Coughing,Diarrhea,4 days,Feline Upper Respiratory Infection
+Cat,Coughing,Sneezing,,,1 week,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 month,Feline Upper Respiratory Infection
+Cat,Eye Discharge,Coughing,Sneezing,Frequent Urination,2 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,3 days,Feline Upper Respiratory Infection
+Cat,Sneezing,Coughing,,,1 day,Feline Upper Respiratory Infection
+Cat,Diarrhea,Excessive Thirst,Coughing,Sneezing,1 day,Feline Upper Respiratory Infection
+Cat,Vomiting,Diarrhea,Skin Lesions,,6 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,3 days,Food Poisoning
+Cat,Bad Breath,Diarrhea,Vomiting,Weight Loss,3 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,6 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,2 days,Food Poisoning
+Cat,Vomiting,Fever,Diarrhea,,6 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Loss of Appetite,,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,3 days,Food Poisoning
+Cat,Bad Breath,Diarrhea,Vomiting,Scratching,1 day,Food Poisoning
+Cat,Vomiting,Bad Breath,Eye Discharge,Diarrhea,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Abdominal Pain,Diarrhea,Vomiting,,1 week,Food Poisoning
+Cat,Diarrhea,Drooling,Vomiting,,6 days,Food Poisoning
+Cat,Bad Breath,Diarrhea,Vomiting,,3 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,Jaundice,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,Excessive Thirst,,4 days,Food Poisoning
+Cat,Eye Discharge,Vomiting,Fever,Diarrhea,2 days,Food Poisoning
+Cat,Lethargy,Vomiting,Diarrhea,,2 weeks,Food Poisoning
+Cat,Vomiting,Diarrhea,Red Eyes,,2 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Lethargy,,3 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,2 days,Food Poisoning
+Cat,Vomiting,Loss of Appetite,Diarrhea,,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Eye Discharge,Diarrhea,Vomiting,,1 week,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,,,5 days,Food Poisoning
+Cat,Vomiting,Sneezing,Diarrhea,,6 days,Food Poisoning
+Cat,Vomiting,Itching,Loss of Appetite,Diarrhea,2 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 week,Food Poisoning
+Cat,Diarrhea,Vomiting,,,2 weeks,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Vomiting,Jaundice,Red Eyes,Diarrhea,4 days,Food Poisoning
+Cat,Vomiting,Excessive Thirst,Diarrhea,,1 week,Food Poisoning
+Cat,Vomiting,Diarrhea,,,6 days,Food Poisoning
+Cat,Sneezing,Vomiting,Diarrhea,Scratching,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 day,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Skin Lesions,Diarrhea,Vomiting,,1 week,Food Poisoning
+Cat,Drooling,Vomiting,Loss of Appetite,Diarrhea,4 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,3 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Eye Discharge,,6 days,Food Poisoning
+Cat,Eye Discharge,Vomiting,Diarrhea,,5 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 week,Food Poisoning
+Cat,Diarrhea,Vomiting,Jaundice,Abdominal Pain,3 days,Food Poisoning
+Cat,Diarrhea,Skin Lesions,Vomiting,Lethargy,2 weeks,Food Poisoning
+Cat,Diarrhea,Vomiting,Weight Loss,Eye Discharge,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,Jaundice,,2 weeks,Food Poisoning
+Cat,Scratching,Diarrhea,Vomiting,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,Loss of Appetite,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,Bad Breath,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Vomiting,Coughing,Diarrhea,,1 day,Food Poisoning
+Cat,Vomiting,Weight Loss,Diarrhea,,2 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 weeks,Food Poisoning
+Cat,Red Eyes,Diarrhea,Vomiting,,1 week,Food Poisoning
+Cat,Weight Loss,Vomiting,Diarrhea,,1 week,Food Poisoning
+Cat,Diarrhea,Drooling,Vomiting,,1 day,Food Poisoning
+Cat,Skin Lesions,Diarrhea,Vomiting,,1 day,Food Poisoning
+Cat,Scratching,Vomiting,Diarrhea,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 day,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 weeks,Food Poisoning
+Cat,Abdominal Pain,Vomiting,Diarrhea,,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Diarrhea,Jaundice,Vomiting,,5 days,Food Poisoning
+Cat,Diarrhea,Excessive Thirst,Vomiting,,1 week,Food Poisoning
+Cat,Vomiting,Hair Loss,Diarrhea,,2 weeks,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 week,Food Poisoning
+Cat,Vomiting,Drooling,Frequent Urination,Diarrhea,1 month,Food Poisoning
+Cat,Sneezing,Vomiting,Diarrhea,,3 days,Food Poisoning
+Cat,Coughing,Vomiting,Diarrhea,,5 days,Food Poisoning
+Cat,Drooling,Vomiting,Jaundice,Diarrhea,2 weeks,Food Poisoning
+Cat,Vomiting,Diarrhea,,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 day,Food Poisoning
+Cat,Diarrhea,Eye Discharge,Vomiting,,1 month,Food Poisoning
+Cat,Sneezing,Skin Lesions,Vomiting,Diarrhea,6 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,2 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Excessive Thirst,Loss of Appetite,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,4 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,2 days,Food Poisoning
+Cat,Diarrhea,Weight Loss,Sneezing,Vomiting,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Jaundice,,5 days,Food Poisoning
+Cat,Coughing,Frequent Urination,Diarrhea,Vomiting,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,6 days,Food Poisoning
+Cat,Vomiting,Excessive Thirst,Diarrhea,,6 days,Food Poisoning
+Cat,Vomiting,Itching,Loss of Appetite,Diarrhea,2 weeks,Food Poisoning
+Cat,Lethargy,Loss of Appetite,Diarrhea,Vomiting,2 weeks,Food Poisoning
+Cat,Coughing,Vomiting,Diarrhea,Loss of Appetite,1 week,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 month,Food Poisoning
+Cat,Vomiting,Excessive Thirst,Diarrhea,Lethargy,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,Drooling,Weight Loss,6 days,Food Poisoning
+Cat,Jaundice,Diarrhea,Vomiting,Sneezing,3 days,Food Poisoning
+Cat,Diarrhea,Drooling,Vomiting,,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,Loss of Appetite,,2 days,Food Poisoning
+Cat,Loss of Appetite,Diarrhea,Vomiting,,1 week,Food Poisoning
+Cat,Vomiting,Itching,Diarrhea,,2 weeks,Food Poisoning
+Cat,Vomiting,Diarrhea,Scratching,Hair Loss,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Diarrhea,Bad Breath,Vomiting,,1 day,Food Poisoning
+Cat,Diarrhea,Lethargy,Vomiting,,3 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Sneezing,Fever,4 days,Food Poisoning
+Cat,Diarrhea,Fever,Vomiting,Sneezing,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,Hair Loss,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 weeks,Food Poisoning
+Cat,Diarrhea,Vomiting,,,6 days,Food Poisoning
+Cat,Drooling,Vomiting,Hair Loss,Diarrhea,6 days,Food Poisoning
+Cat,Weight Loss,Diarrhea,Vomiting,,1 day,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 day,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,Scratching,,3 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Sneezing,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,4 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Skin Lesions,Coughing,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Vomiting,Sneezing,Diarrhea,Eye Discharge,6 days,Food Poisoning
+Cat,Excessive Thirst,Vomiting,Loss of Appetite,Diarrhea,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,4 days,Food Poisoning
+Cat,Vomiting,Itching,Scratching,Diarrhea,4 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,5 days,Food Poisoning
+Cat,Diarrhea,Fever,Vomiting,Jaundice,5 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Lethargy,Eye Discharge,Vomiting,Diarrhea,2 weeks,Food Poisoning
+Cat,Bad Breath,Vomiting,Diarrhea,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,2 days,Food Poisoning
+Cat,Diarrhea,Sneezing,Fever,Vomiting,6 days,Food Poisoning
+Cat,Jaundice,Vomiting,Diarrhea,,3 days,Food Poisoning
+Cat,Diarrhea,Skin Lesions,Vomiting,,2 weeks,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Diarrhea,Sneezing,Vomiting,,2 weeks,Food Poisoning
+Cat,Diarrhea,Loss of Appetite,Vomiting,,6 days,Food Poisoning
+Cat,Coughing,Itching,Vomiting,Diarrhea,5 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,3 days,Food Poisoning
+Cat,Itching,Vomiting,Diarrhea,,3 days,Food Poisoning
+Cat,Diarrhea,Bad Breath,Vomiting,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 day,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 week,Food Poisoning
+Cat,Diarrhea,Loss of Appetite,Vomiting,Skin Lesions,3 days,Food Poisoning
+Cat,Vomiting,Sneezing,Diarrhea,,2 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,2 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Excessive Thirst,,2 weeks,Food Poisoning
+Cat,Lethargy,Vomiting,Diarrhea,,5 days,Food Poisoning
+Cat,Itching,Vomiting,Diarrhea,,1 week,Food Poisoning
+Cat,Vomiting,Coughing,Diarrhea,,2 weeks,Food Poisoning
+Cat,Diarrhea,Frequent Urination,Vomiting,,2 weeks,Food Poisoning
+Cat,Itching,Abdominal Pain,Vomiting,Diarrhea,2 days,Food Poisoning
+Cat,Vomiting,Lethargy,Diarrhea,,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,4 days,Food Poisoning
+Cat,Vomiting,Hair Loss,Diarrhea,Frequent Urination,2 days,Food Poisoning
+Cat,Vomiting,Sneezing,Diarrhea,,2 days,Food Poisoning
+Cat,Vomiting,Scratching,Diarrhea,,4 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,5 days,Food Poisoning
+Cat,Diarrhea,Vomiting,Weight Loss,,4 days,Food Poisoning
+Cat,Diarrhea,Vomiting,Skin Lesions,,2 days,Food Poisoning
+Cat,Itching,Vomiting,Fever,Diarrhea,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 day,Food Poisoning
+Cat,Diarrhea,Vomiting,,,5 days,Food Poisoning
+Cat,Eye Discharge,Diarrhea,Vomiting,,4 days,Food Poisoning
+Cat,Abdominal Pain,Diarrhea,Vomiting,,1 day,Food Poisoning
+Cat,Scratching,Diarrhea,Vomiting,,1 month,Food Poisoning
+Cat,Weight Loss,Vomiting,Diarrhea,,6 days,Food Poisoning
+Cat,Vomiting,Diarrhea,Red Eyes,Sneezing,4 days,Food Poisoning
+Cat,Lethargy,Vomiting,Sneezing,Diarrhea,1 day,Food Poisoning
+Cat,Bad Breath,Diarrhea,Vomiting,Loss of Appetite,6 days,Food Poisoning
+Cat,Diarrhea,Itching,Vomiting,,3 days,Food Poisoning
+Cat,Diarrhea,Drooling,Vomiting,,5 days,Food Poisoning
+Cat,Abdominal Pain,Diarrhea,Vomiting,,1 month,Food Poisoning
+Cat,Weight Loss,Jaundice,Vomiting,Diarrhea,1 month,Food Poisoning
+Cat,Diarrhea,Weight Loss,Vomiting,,1 day,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 week,Food Poisoning
+Cat,Eye Discharge,Vomiting,Itching,Diarrhea,5 days,Food Poisoning
+Cat,Lethargy,Vomiting,Diarrhea,,1 week,Food Poisoning
+Cat,Vomiting,Diarrhea,Bad Breath,,4 days,Food Poisoning
+Cat,Scratching,Coughing,Vomiting,Diarrhea,4 days,Food Poisoning
+Cat,Vomiting,Hair Loss,Bad Breath,Diarrhea,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,Weight Loss,Eye Discharge,5 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,Drooling,,4 days,Food Poisoning
+Cat,Diarrhea,Vomiting,,,3 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,5 days,Food Poisoning
+Cat,Hair Loss,Diarrhea,Vomiting,,4 days,Food Poisoning
+Cat,Vomiting,Diarrhea,,,5 days,Food Poisoning
+Cat,Eye Discharge,Vomiting,Diarrhea,,3 days,Food Poisoning
+Cat,Vomiting,Bad Breath,Diarrhea,Sneezing,1 week,Food Poisoning
+Cat,Diarrhea,Lethargy,Vomiting,Eye Discharge,1 week,Food Poisoning
+Cat,Itching,Diarrhea,Vomiting,,1 month,Food Poisoning
+Cat,Diarrhea,Vomiting,,,1 month,Food Poisoning
+Cat,Vomiting,Diarrhea,,,1 month,Food Poisoning
+Cat,Diarrhea,Bad Breath,Vomiting,,2 weeks,Food Poisoning
+Cat,Diarrhea,Skin Lesions,Scratching,Vomiting,4 days,Food Poisoning
+Cat,Skin Lesions,Itching,,,2 weeks,Cat Skin Infection
+Cat,Itching,Diarrhea,Skin Lesions,,1 month,Cat Skin Infection
+Cat,Sneezing,Itching,Skin Lesions,,2 days,Cat Skin Infection
+Cat,Itching,Diarrhea,Skin Lesions,Fever,6 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,Frequent Urination,Vomiting,6 days,Cat Skin Infection
+Cat,Abdominal Pain,Lethargy,Itching,Skin Lesions,2 weeks,Cat Skin Infection
+Cat,Weight Loss,Itching,Skin Lesions,Eye Discharge,3 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 day,Cat Skin Infection
+Cat,Fever,Itching,Loss of Appetite,Skin Lesions,6 days,Cat Skin Infection
+Cat,Skin Lesions,Drooling,Itching,Diarrhea,1 day,Cat Skin Infection
+Cat,Itching,Vomiting,Hair Loss,Skin Lesions,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Itching,Hair Loss,,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Itching,Loss of Appetite,Eye Discharge,1 month,Cat Skin Infection
+Cat,Frequent Urination,Itching,Skin Lesions,,5 days,Cat Skin Infection
+Cat,Excessive Thirst,Skin Lesions,Itching,,6 days,Cat Skin Infection
+Cat,Itching,Fever,Skin Lesions,,1 month,Cat Skin Infection
+Cat,Itching,Skin Lesions,Scratching,Drooling,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Fever,Abdominal Pain,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Loss of Appetite,Itching,,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Excessive Thirst,Itching,Fever,1 week,Cat Skin Infection
+Cat,Itching,Scratching,Skin Lesions,Jaundice,2 days,Cat Skin Infection
+Cat,Skin Lesions,Diarrhea,Itching,,5 days,Cat Skin Infection
+Cat,Frequent Urination,Skin Lesions,Itching,Weight Loss,2 days,Cat Skin Infection
+Cat,Itching,Hair Loss,Drooling,Skin Lesions,1 month,Cat Skin Infection
+Cat,Itching,Skin Lesions,Drooling,,1 month,Cat Skin Infection
+Cat,Itching,Skin Lesions,Vomiting,Weight Loss,3 days,Cat Skin Infection
+Cat,Itching,Abdominal Pain,Skin Lesions,Drooling,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Frequent Urination,Red Eyes,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 day,Cat Skin Infection
+Cat,Itching,Skin Lesions,Hair Loss,,2 days,Cat Skin Infection
+Cat,Hair Loss,Skin Lesions,Itching,,1 week,Cat Skin Infection
+Cat,Excessive Thirst,Itching,Skin Lesions,,1 day,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,3 days,Cat Skin Infection
+Cat,Lethargy,Skin Lesions,Itching,,3 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Lethargy,Excessive Thirst,5 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,3 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 day,Cat Skin Infection
+Cat,Skin Lesions,Lethargy,Itching,,4 days,Cat Skin Infection
+Cat,Jaundice,Skin Lesions,Itching,,1 month,Cat Skin Infection
+Cat,Drooling,Skin Lesions,Itching,,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Abdominal Pain,Sneezing,Itching,1 day,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,2 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,6 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 month,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 month,Cat Skin Infection
+Cat,Itching,Jaundice,Skin Lesions,,3 days,Cat Skin Infection
+Cat,Itching,Loss of Appetite,Skin Lesions,Hair Loss,1 month,Cat Skin Infection
+Cat,Itching,Skin Lesions,Scratching,Jaundice,1 week,Cat Skin Infection
+Cat,Vomiting,Skin Lesions,Itching,,6 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Sneezing,,2 days,Cat Skin Infection
+Cat,Skin Lesions,Fever,Itching,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Weight Loss,Itching,Bad Breath,4 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Red Eyes,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,5 days,Cat Skin Infection
+Cat,Itching,Sneezing,Skin Lesions,,1 day,Cat Skin Infection
+Cat,Skin Lesions,Drooling,Itching,Red Eyes,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,3 days,Cat Skin Infection
+Cat,Frequent Urination,Itching,Red Eyes,Skin Lesions,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,5 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 month,Cat Skin Infection
+Cat,Itching,Fever,Skin Lesions,,3 days,Cat Skin Infection
+Cat,Itching,Fever,Skin Lesions,Lethargy,6 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 week,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,3 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,Hair Loss,,5 days,Cat Skin Infection
+Cat,Hair Loss,Skin Lesions,Itching,Fever,2 weeks,Cat Skin Infection
+Cat,Weight Loss,Red Eyes,Itching,Skin Lesions,5 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,3 days,Cat Skin Infection
+Cat,Skin Lesions,Sneezing,Itching,Fever,1 month,Cat Skin Infection
+Cat,Itching,Skin Lesions,Frequent Urination,Hair Loss,2 days,Cat Skin Infection
+Cat,Jaundice,Itching,Sneezing,Skin Lesions,1 day,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,5 days,Cat Skin Infection
+Cat,Itching,Diarrhea,Skin Lesions,,2 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,Scratching,,1 day,Cat Skin Infection
+Cat,Loss of Appetite,Skin Lesions,Itching,Scratching,1 day,Cat Skin Infection
+Cat,Loss of Appetite,Itching,Abdominal Pain,Skin Lesions,1 week,Cat Skin Infection
+Cat,Coughing,Itching,Skin Lesions,Red Eyes,2 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Itching,Red Eyes,Skin Lesions,,3 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Weight Loss,Itching,Frequent Urination,4 days,Cat Skin Infection
+Cat,Skin Lesions,Drooling,Itching,,2 weeks,Cat Skin Infection
+Cat,Itching,Skin Lesions,Lethargy,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Fever,Drooling,3 days,Cat Skin Infection
+Cat,Skin Lesions,Lethargy,Itching,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,5 days,Cat Skin Infection
+Cat,Skin Lesions,Jaundice,Itching,,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Vomiting,Itching,,5 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,Bad Breath,Abdominal Pain,2 days,Cat Skin Infection
+Cat,Weight Loss,Skin Lesions,Itching,,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,5 days,Cat Skin Infection
+Cat,Itching,Loss of Appetite,Skin Lesions,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Red Eyes,Fever,1 day,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 week,Cat Skin Infection
+Cat,Vomiting,Skin Lesions,Lethargy,Itching,1 week,Cat Skin Infection
+Cat,Itching,Frequent Urination,Bad Breath,Skin Lesions,5 days,Cat Skin Infection
+Cat,Itching,Jaundice,Skin Lesions,,1 week,Cat Skin Infection
+Cat,Itching,Skin Lesions,Coughing,,2 weeks,Cat Skin Infection
+Cat,Eye Discharge,Itching,Skin Lesions,Coughing,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 day,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 day,Cat Skin Infection
+Cat,Bad Breath,Skin Lesions,Itching,,6 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Frequent Urination,,6 days,Cat Skin Infection
+Cat,Hair Loss,Itching,Skin Lesions,,1 month,Cat Skin Infection
+Cat,Itching,Sneezing,Eye Discharge,Skin Lesions,3 days,Cat Skin Infection
+Cat,Bad Breath,Skin Lesions,Itching,Frequent Urination,1 month,Cat Skin Infection
+Cat,Red Eyes,Skin Lesions,Bad Breath,Itching,1 month,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,6 days,Cat Skin Infection
+Cat,Jaundice,Skin Lesions,Red Eyes,Itching,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,4 days,Cat Skin Infection
+Cat,Excessive Thirst,Skin Lesions,Itching,,3 days,Cat Skin Infection
+Cat,Coughing,Itching,Skin Lesions,,3 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 day,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Frequent Urination,Skin Lesions,Itching,,1 month,Cat Skin Infection
+Cat,Skin Lesions,Drooling,Itching,,1 week,Cat Skin Infection
+Cat,Frequent Urination,Itching,Bad Breath,Skin Lesions,4 days,Cat Skin Infection
+Cat,Skin Lesions,Bad Breath,Itching,Hair Loss,3 days,Cat Skin Infection
+Cat,Sneezing,Itching,Skin Lesions,Lethargy,5 days,Cat Skin Infection
+Cat,Skin Lesions,Abdominal Pain,Itching,Scratching,2 weeks,Cat Skin Infection
+Cat,Itching,Skin Lesions,Eye Discharge,,5 days,Cat Skin Infection
+Cat,Weight Loss,Skin Lesions,Itching,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Bad Breath,,2 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Coughing,Itching,Sneezing,Skin Lesions,1 week,Cat Skin Infection
+Cat,Coughing,Skin Lesions,Itching,,1 month,Cat Skin Infection
+Cat,Skin Lesions,Itching,Diarrhea,Red Eyes,1 month,Cat Skin Infection
+Cat,Abdominal Pain,Skin Lesions,Itching,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Vomiting,Itching,,4 days,Cat Skin Infection
+Cat,Abdominal Pain,Itching,Skin Lesions,,6 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,Frequent Urination,Coughing,3 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 month,Cat Skin Infection
+Cat,Skin Lesions,Vomiting,Excessive Thirst,Itching,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,5 days,Cat Skin Infection
+Cat,Diarrhea,Skin Lesions,Itching,,3 days,Cat Skin Infection
+Cat,Coughing,Skin Lesions,Itching,,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Scratching,,1 week,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Diarrhea,Skin Lesions,Itching,,5 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,4 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Frequent Urination,Itching,Skin Lesions,Jaundice,2 weeks,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,3 days,Cat Skin Infection
+Cat,Coughing,Itching,Hair Loss,Skin Lesions,2 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Scratching,,2 weeks,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Jaundice,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,5 days,Cat Skin Infection
+Cat,Skin Lesions,Frequent Urination,Excessive Thirst,Itching,3 days,Cat Skin Infection
+Cat,Coughing,Itching,Fever,Skin Lesions,3 days,Cat Skin Infection
+Cat,Diarrhea,Skin Lesions,Itching,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Coughing,Itching,Lethargy,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 day,Cat Skin Infection
+Cat,Skin Lesions,Drooling,Itching,,1 month,Cat Skin Infection
+Cat,Itching,Diarrhea,Skin Lesions,Frequent Urination,1 month,Cat Skin Infection
+Cat,Frequent Urination,Lethargy,Skin Lesions,Itching,1 day,Cat Skin Infection
+Cat,Abdominal Pain,Skin Lesions,Itching,Loss of Appetite,6 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,3 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Coughing,Itching,Eye Discharge,1 day,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 month,Cat Skin Infection
+Cat,Itching,Sneezing,Skin Lesions,Jaundice,4 days,Cat Skin Infection
+Cat,Excessive Thirst,Skin Lesions,Itching,,4 days,Cat Skin Infection
+Cat,Loss of Appetite,Itching,Skin Lesions,,2 weeks,Cat Skin Infection
+Cat,Itching,Skin Lesions,Excessive Thirst,,3 days,Cat Skin Infection
+Cat,Skin Lesions,Frequent Urination,Scratching,Itching,2 days,Cat Skin Infection
+Cat,Skin Lesions,Red Eyes,Coughing,Itching,6 days,Cat Skin Infection
+Cat,Red Eyes,Skin Lesions,Itching,Eye Discharge,1 month,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,6 days,Cat Skin Infection
+Cat,Skin Lesions,Weight Loss,Itching,,3 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,Eye Discharge,Lethargy,2 weeks,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 month,Cat Skin Infection
+Cat,Skin Lesions,Drooling,Diarrhea,Itching,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,2 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Jaundice,,2 weeks,Cat Skin Infection
+Cat,Frequent Urination,Skin Lesions,Itching,Lethargy,2 days,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,2 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,Lethargy,,3 days,Cat Skin Infection
+Cat,Loss of Appetite,Lethargy,Skin Lesions,Itching,4 days,Cat Skin Infection
+Cat,Itching,Skin Lesions,,,1 week,Cat Skin Infection
+Cat,Skin Lesions,Itching,,,1 week,Cat Skin Infection
+Cat,Weight Loss,Excessive Thirst,,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,3 days,Diabetes Mellitus
+Cat,Lethargy,Excessive Thirst,Weight Loss,Bad Breath,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 month,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Itching,Weight Loss,Eye Discharge,4 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Vomiting,Coughing,1 day,Diabetes Mellitus
+Cat,Vomiting,Weight Loss,Excessive Thirst,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Lethargy,Excessive Thirst,Frequent Urination,1 week,Diabetes Mellitus
+Cat,Jaundice,Red Eyes,Excessive Thirst,Weight Loss,1 month,Diabetes Mellitus
+Cat,Weight Loss,Diarrhea,Loss of Appetite,Excessive Thirst,1 week,Diabetes Mellitus
+Cat,Weight Loss,Jaundice,Excessive Thirst,Coughing,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Frequent Urination,Vomiting,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Hair Loss,Coughing,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Drooling,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,4 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,3 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Drooling,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Skin Lesions,Weight Loss,Eye Discharge,1 month,Diabetes Mellitus
+Cat,Lethargy,Weight Loss,Excessive Thirst,Frequent Urination,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Weight Loss,Lethargy,Excessive Thirst,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 week,Diabetes Mellitus
+Cat,Coughing,Hair Loss,Weight Loss,Excessive Thirst,1 day,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 day,Diabetes Mellitus
+Cat,Weight Loss,Jaundice,Excessive Thirst,Diarrhea,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Red Eyes,Excessive Thirst,,2 weeks,Diabetes Mellitus
+Cat,Bad Breath,Weight Loss,Coughing,Excessive Thirst,4 days,Diabetes Mellitus
+Cat,Abdominal Pain,Weight Loss,Excessive Thirst,Bad Breath,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,4 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Coughing,,6 days,Diabetes Mellitus
+Cat,Red Eyes,Excessive Thirst,Weight Loss,,4 days,Diabetes Mellitus
+Cat,Weight Loss,Jaundice,Excessive Thirst,,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Drooling,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 week,Diabetes Mellitus
+Cat,Weight Loss,Hair Loss,Jaundice,Excessive Thirst,2 weeks,Diabetes Mellitus
+Cat,Lethargy,Fever,Excessive Thirst,Weight Loss,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Frequent Urination,Vomiting,Weight Loss,Excessive Thirst,1 month,Diabetes Mellitus
+Cat,Hair Loss,Excessive Thirst,Weight Loss,Coughing,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 week,Diabetes Mellitus
+Cat,Skin Lesions,Weight Loss,Excessive Thirst,Vomiting,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Abdominal Pain,Weight Loss,,1 day,Diabetes Mellitus
+Cat,Scratching,Weight Loss,Excessive Thirst,Bad Breath,3 days,Diabetes Mellitus
+Cat,Excessive Thirst,Vomiting,Lethargy,Weight Loss,3 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Drooling,Vomiting,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Frequent Urination,,5 days,Diabetes Mellitus
+Cat,Eye Discharge,Excessive Thirst,Weight Loss,,6 days,Diabetes Mellitus
+Cat,Itching,Abdominal Pain,Excessive Thirst,Weight Loss,4 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Itching,,2 days,Diabetes Mellitus
+Cat,Drooling,Excessive Thirst,Weight Loss,,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 days,Diabetes Mellitus
+Cat,Jaundice,Excessive Thirst,Weight Loss,,4 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Fever,,6 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 day,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,6 days,Diabetes Mellitus
+Cat,Abdominal Pain,Fever,Weight Loss,Excessive Thirst,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Sneezing,Weight Loss,,2 weeks,Diabetes Mellitus
+Cat,Scratching,Weight Loss,Drooling,Excessive Thirst,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 day,Diabetes Mellitus
+Cat,Eye Discharge,Excessive Thirst,Weight Loss,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Coughing,Weight Loss,Vomiting,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,3 days,Diabetes Mellitus
+Cat,Hair Loss,Excessive Thirst,Weight Loss,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Lethargy,,2 days,Diabetes Mellitus
+Cat,Eye Discharge,Weight Loss,Excessive Thirst,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Coughing,Excessive Thirst,,4 days,Diabetes Mellitus
+Cat,Vomiting,Excessive Thirst,Weight Loss,,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Bad Breath,Weight Loss,Scratching,Excessive Thirst,1 day,Diabetes Mellitus
+Cat,Lethargy,Excessive Thirst,Sneezing,Weight Loss,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Diarrhea,Abdominal Pain,Weight Loss,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,5 days,Diabetes Mellitus
+Cat,Red Eyes,Excessive Thirst,Weight Loss,Hair Loss,4 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Lethargy,Jaundice,Weight Loss,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Skin Lesions,Abdominal Pain,Excessive Thirst,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Red Eyes,Weight Loss,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,6 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 week,Diabetes Mellitus
+Cat,Eye Discharge,Lethargy,Excessive Thirst,Weight Loss,4 days,Diabetes Mellitus
+Cat,Weight Loss,Red Eyes,Excessive Thirst,,1 week,Diabetes Mellitus
+Cat,Skin Lesions,Excessive Thirst,Weight Loss,,1 month,Diabetes Mellitus
+Cat,Drooling,Weight Loss,Excessive Thirst,,6 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Coughing,,6 days,Diabetes Mellitus
+Cat,Jaundice,Bad Breath,Excessive Thirst,Weight Loss,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Eye Discharge,Excessive Thirst,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Hair Loss,Weight Loss,,4 days,Diabetes Mellitus
+Cat,Weight Loss,Vomiting,Excessive Thirst,,3 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Diarrhea,,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Loss of Appetite,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Diarrhea,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 weeks,Diabetes Mellitus
+Cat,Frequent Urination,Excessive Thirst,Abdominal Pain,Weight Loss,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Weight Loss,Bad Breath,Sneezing,Excessive Thirst,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Abdominal Pain,Weight Loss,,4 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Bad Breath,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,6 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 month,Diabetes Mellitus
+Cat,Weight Loss,Bad Breath,Excessive Thirst,,1 day,Diabetes Mellitus
+Cat,Coughing,Excessive Thirst,Weight Loss,,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Drooling,Fever,Weight Loss,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 month,Diabetes Mellitus
+Cat,Weight Loss,Scratching,Excessive Thirst,Fever,5 days,Diabetes Mellitus
+Cat,Weight Loss,Itching,Red Eyes,Excessive Thirst,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Sneezing,,1 week,Diabetes Mellitus
+Cat,Eye Discharge,Abdominal Pain,Weight Loss,Excessive Thirst,1 day,Diabetes Mellitus
+Cat,Jaundice,Skin Lesions,Weight Loss,Excessive Thirst,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Drooling,,3 days,Diabetes Mellitus
+Cat,Weight Loss,Itching,Bad Breath,Excessive Thirst,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Coughing,Weight Loss,,1 month,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Skin Lesions,,3 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Scratching,Weight Loss,,1 day,Diabetes Mellitus
+Cat,Itching,Excessive Thirst,Jaundice,Weight Loss,5 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 month,Diabetes Mellitus
+Cat,Excessive Thirst,Itching,Weight Loss,,2 days,Diabetes Mellitus
+Cat,Vomiting,Jaundice,Excessive Thirst,Weight Loss,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 month,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Itching,Excessive Thirst,Weight Loss,Lethargy,2 weeks,Diabetes Mellitus
+Cat,Bad Breath,Excessive Thirst,Weight Loss,,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Frequent Urination,Scratching,Weight Loss,6 days,Diabetes Mellitus
+Cat,Scratching,Itching,Excessive Thirst,Weight Loss,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Sneezing,Fever,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Jaundice,Weight Loss,Red Eyes,4 days,Diabetes Mellitus
+Cat,Excessive Thirst,Jaundice,Frequent Urination,Weight Loss,3 days,Diabetes Mellitus
+Cat,Diarrhea,Weight Loss,Excessive Thirst,Frequent Urination,5 days,Diabetes Mellitus
+Cat,Eye Discharge,Weight Loss,Excessive Thirst,,2 days,Diabetes Mellitus
+Cat,Loss of Appetite,Diarrhea,Weight Loss,Excessive Thirst,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Abdominal Pain,Itching,4 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Scratching,Drooling,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Vomiting,Excessive Thirst,,6 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Skin Lesions,Scratching,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,3 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 weeks,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,3 days,Diabetes Mellitus
+Cat,Excessive Thirst,Bad Breath,Weight Loss,,1 month,Diabetes Mellitus
+Cat,Diarrhea,Weight Loss,Excessive Thirst,,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 month,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,2 days,Diabetes Mellitus
+Cat,Abdominal Pain,Weight Loss,Eye Discharge,Excessive Thirst,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 month,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Lethargy,,1 day,Diabetes Mellitus
+Cat,Skin Lesions,Excessive Thirst,Weight Loss,Eye Discharge,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 week,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Red Eyes,Lethargy,6 days,Diabetes Mellitus
+Cat,Scratching,Loss of Appetite,Excessive Thirst,Weight Loss,4 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 month,Diabetes Mellitus
+Cat,Skin Lesions,Excessive Thirst,Vomiting,Weight Loss,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Skin Lesions,Excessive Thirst,Scratching,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,4 days,Diabetes Mellitus
+Cat,Lethargy,Eye Discharge,Weight Loss,Excessive Thirst,3 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Abdominal Pain,,5 days,Diabetes Mellitus
+Cat,Weight Loss,Hair Loss,Excessive Thirst,Bad Breath,1 week,Diabetes Mellitus
+Cat,Scratching,Excessive Thirst,Sneezing,Weight Loss,5 days,Diabetes Mellitus
+Cat,Weight Loss,Fever,Bad Breath,Excessive Thirst,6 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,1 day,Diabetes Mellitus
+Cat,Loss of Appetite,Weight Loss,Excessive Thirst,,3 days,Diabetes Mellitus
+Cat,Weight Loss,Vomiting,Excessive Thirst,,1 day,Diabetes Mellitus
+Cat,Bad Breath,Excessive Thirst,Weight Loss,,1 month,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Diarrhea,Scratching,2 days,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,,,3 days,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 day,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,Skin Lesions,,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Diarrhea,,3 days,Diabetes Mellitus
+Cat,Skin Lesions,Excessive Thirst,Weight Loss,,2 weeks,Diabetes Mellitus
+Cat,Weight Loss,Excessive Thirst,Hair Loss,,1 day,Diabetes Mellitus
+Cat,Weight Loss,Jaundice,Excessive Thirst,Frequent Urination,1 week,Diabetes Mellitus
+Cat,Excessive Thirst,Weight Loss,,,1 week,Diabetes Mellitus
+Cat,Diarrhea,Red Eyes,Coughing,Eye Discharge,2 days,Conjunctivitis
+Cat,Eye Discharge,Vomiting,Red Eyes,Sneezing,5 days,Conjunctivitis
+Cat,Loss of Appetite,Eye Discharge,Red Eyes,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Loss of Appetite,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Excessive Thirst,,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Diarrhea,,2 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Fever,,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,5 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Scratching,,1 day,Conjunctivitis
+Cat,Red Eyes,Vomiting,Eye Discharge,,5 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Red Eyes,Lethargy,Eye Discharge,,1 month,Conjunctivitis
+Cat,Scratching,Eye Discharge,Bad Breath,Red Eyes,1 week,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 week,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Bad Breath,,4 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Itching,,3 days,Conjunctivitis
+Cat,Eye Discharge,Excessive Thirst,Red Eyes,Vomiting,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 month,Conjunctivitis
+Cat,Eye Discharge,Scratching,Red Eyes,,1 week,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 weeks,Conjunctivitis
+Cat,Hair Loss,Eye Discharge,Red Eyes,,1 week,Conjunctivitis
+Cat,Red Eyes,Lethargy,Eye Discharge,,5 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,5 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 day,Conjunctivitis
+Cat,Drooling,Lethargy,Red Eyes,Eye Discharge,2 days,Conjunctivitis
+Cat,Fever,Eye Discharge,Red Eyes,,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Excessive Thirst,Drooling,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Excessive Thirst,Drooling,4 days,Conjunctivitis
+Cat,Scratching,Red Eyes,Eye Discharge,,2 days,Conjunctivitis
+Cat,Red Eyes,Abdominal Pain,Eye Discharge,,6 days,Conjunctivitis
+Cat,Red Eyes,Excessive Thirst,Eye Discharge,Skin Lesions,1 week,Conjunctivitis
+Cat,Jaundice,Red Eyes,Abdominal Pain,Eye Discharge,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 week,Conjunctivitis
+Cat,Bad Breath,Red Eyes,Eye Discharge,,2 weeks,Conjunctivitis
+Cat,Scratching,Weight Loss,Red Eyes,Eye Discharge,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 week,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Drooling,Red Eyes,Jaundice,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Sneezing,,1 month,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 week,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Red Eyes,Bad Breath,Eye Discharge,,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Excessive Thirst,,4 days,Conjunctivitis
+Cat,Itching,Eye Discharge,Red Eyes,,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Itching,Lethargy,1 day,Conjunctivitis
+Cat,Red Eyes,Fever,Loss of Appetite,Eye Discharge,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 day,Conjunctivitis
+Cat,Bad Breath,Coughing,Red Eyes,Eye Discharge,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,4 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 days,Conjunctivitis
+Cat,Hair Loss,Eye Discharge,Lethargy,Red Eyes,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Skin Lesions,Excessive Thirst,1 week,Conjunctivitis
+Cat,Sneezing,Eye Discharge,Red Eyes,,1 week,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Fever,,4 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 month,Conjunctivitis
+Cat,Weight Loss,Eye Discharge,Jaundice,Red Eyes,5 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Bad Breath,Frequent Urination,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,6 days,Conjunctivitis
+Cat,Fever,Hair Loss,Eye Discharge,Red Eyes,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 weeks,Conjunctivitis
+Cat,Excessive Thirst,Eye Discharge,Jaundice,Red Eyes,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 week,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Loss of Appetite,Sneezing,2 weeks,Conjunctivitis
+Cat,Sneezing,Red Eyes,Bad Breath,Eye Discharge,3 days,Conjunctivitis
+Cat,Vomiting,Eye Discharge,Red Eyes,Sneezing,6 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 day,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,5 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Hair Loss,,2 weeks,Conjunctivitis
+Cat,Red Eyes,Fever,Eye Discharge,Itching,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Itching,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Bad Breath,,1 month,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 week,Conjunctivitis
+Cat,Itching,Drooling,Red Eyes,Eye Discharge,1 day,Conjunctivitis
+Cat,Eye Discharge,Vomiting,Coughing,Red Eyes,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,4 days,Conjunctivitis
+Cat,Scratching,Fever,Red Eyes,Eye Discharge,1 week,Conjunctivitis
+Cat,Fever,Eye Discharge,Red Eyes,,6 days,Conjunctivitis
+Cat,Eye Discharge,Jaundice,Itching,Red Eyes,1 day,Conjunctivitis
+Cat,Eye Discharge,Fever,Red Eyes,Scratching,1 day,Conjunctivitis
+Cat,Excessive Thirst,Red Eyes,Eye Discharge,,2 days,Conjunctivitis
+Cat,Red Eyes,Loss of Appetite,Skin Lesions,Eye Discharge,6 days,Conjunctivitis
+Cat,Coughing,Eye Discharge,Fever,Red Eyes,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 month,Conjunctivitis
+Cat,Hair Loss,Eye Discharge,Red Eyes,,4 days,Conjunctivitis
+Cat,Eye Discharge,Coughing,Red Eyes,,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 month,Conjunctivitis
+Cat,Weight Loss,Eye Discharge,Red Eyes,,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,3 days,Conjunctivitis
+Cat,Red Eyes,Diarrhea,Lethargy,Eye Discharge,5 days,Conjunctivitis
+Cat,Eye Discharge,Lethargy,Red Eyes,,1 week,Conjunctivitis
+Cat,Red Eyes,Hair Loss,Itching,Eye Discharge,1 day,Conjunctivitis
+Cat,Abdominal Pain,Red Eyes,Eye Discharge,,6 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 week,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 month,Conjunctivitis
+Cat,Lethargy,Itching,Eye Discharge,Red Eyes,1 day,Conjunctivitis
+Cat,Eye Discharge,Excessive Thirst,Red Eyes,Sneezing,3 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Skin Lesions,Red Eyes,Eye Discharge,Weight Loss,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Frequent Urination,Sneezing,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Vomiting,Red Eyes,Frequent Urination,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Itching,,4 days,Conjunctivitis
+Cat,Eye Discharge,Excessive Thirst,Red Eyes,Weight Loss,4 days,Conjunctivitis
+Cat,Frequent Urination,Eye Discharge,Lethargy,Red Eyes,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Scratching,,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Scratching,Red Eyes,,2 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Red Eyes,Loss of Appetite,Eye Discharge,,4 days,Conjunctivitis
+Cat,Hair Loss,Eye Discharge,Excessive Thirst,Red Eyes,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Fever,,3 days,Conjunctivitis
+Cat,Hair Loss,Red Eyes,Bad Breath,Eye Discharge,6 days,Conjunctivitis
+Cat,Hair Loss,Eye Discharge,Red Eyes,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Itching,Red Eyes,Eye Discharge,,1 month,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,6 days,Conjunctivitis
+Cat,Drooling,Itching,Red Eyes,Eye Discharge,4 days,Conjunctivitis
+Cat,Eye Discharge,Loss of Appetite,Red Eyes,,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Skin Lesions,,5 days,Conjunctivitis
+Cat,Excessive Thirst,Eye Discharge,Red Eyes,Itching,3 days,Conjunctivitis
+Cat,Jaundice,Red Eyes,Eye Discharge,,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,4 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,4 days,Conjunctivitis
+Cat,Red Eyes,Vomiting,Eye Discharge,,1 week,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Hair Loss,,1 day,Conjunctivitis
+Cat,Itching,Red Eyes,Eye Discharge,Abdominal Pain,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Red Eyes,Scratching,Eye Discharge,,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Eye Discharge,Frequent Urination,Red Eyes,Excessive Thirst,2 days,Conjunctivitis
+Cat,Jaundice,Red Eyes,Diarrhea,Eye Discharge,6 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Frequent Urination,Bad Breath,1 month,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Itching,,2 days,Conjunctivitis
+Cat,Bad Breath,Red Eyes,Eye Discharge,,1 day,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,5 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,5 days,Conjunctivitis
+Cat,Red Eyes,Frequent Urination,Drooling,Eye Discharge,5 days,Conjunctivitis
+Cat,Jaundice,Eye Discharge,Red Eyes,Skin Lesions,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Lethargy,Red Eyes,Coughing,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Fever,Weight Loss,Red Eyes,1 day,Conjunctivitis
+Cat,Eye Discharge,Lethargy,Vomiting,Red Eyes,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Loss of Appetite,Red Eyes,,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Itching,Coughing,2 days,Conjunctivitis
+Cat,Red Eyes,Skin Lesions,Eye Discharge,Bad Breath,3 days,Conjunctivitis
+Cat,Vomiting,Weight Loss,Red Eyes,Eye Discharge,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 day,Conjunctivitis
+Cat,Eye Discharge,Hair Loss,Red Eyes,Frequent Urination,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Abdominal Pain,,2 weeks,Conjunctivitis
+Cat,Itching,Eye Discharge,Diarrhea,Red Eyes,1 day,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 month,Conjunctivitis
+Cat,Red Eyes,Abdominal Pain,Eye Discharge,,4 days,Conjunctivitis
+Cat,Excessive Thirst,Eye Discharge,Red Eyes,,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Coughing,,4 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,4 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Frequent Urination,Diarrhea,2 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,4 days,Conjunctivitis
+Cat,Eye Discharge,Frequent Urination,Red Eyes,Abdominal Pain,5 days,Conjunctivitis
+Cat,Skin Lesions,Jaundice,Red Eyes,Eye Discharge,2 weeks,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,6 days,Conjunctivitis
+Cat,Eye Discharge,Excessive Thirst,Red Eyes,,1 day,Conjunctivitis
+Cat,Eye Discharge,Lethargy,Red Eyes,,1 month,Conjunctivitis
+Cat,Eye Discharge,Hair Loss,Vomiting,Red Eyes,1 day,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 month,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,3 days,Conjunctivitis
+Cat,Eye Discharge,Jaundice,Red Eyes,,5 days,Conjunctivitis
+Cat,Itching,Eye Discharge,Red Eyes,,6 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,Itching,,1 day,Conjunctivitis
+Cat,Red Eyes,Hair Loss,Eye Discharge,,1 month,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,1 month,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 week,Conjunctivitis
+Cat,Red Eyes,Bad Breath,Eye Discharge,,2 weeks,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,,,2 days,Conjunctivitis
+Cat,Red Eyes,Coughing,Eye Discharge,Vomiting,4 days,Conjunctivitis
+Cat,Red Eyes,Eye Discharge,,,1 day,Conjunctivitis
+Cat,Loss of Appetite,Eye Discharge,Red Eyes,,4 days,Conjunctivitis
+Cat,Lethargy,Abdominal Pain,Red Eyes,Eye Discharge,6 days,Conjunctivitis
+Cat,Eye Discharge,Sneezing,Red Eyes,,3 days,Conjunctivitis
+Cat,Eye Discharge,Red Eyes,Vomiting,,1 day,Conjunctivitis
+Cat,Abdominal Pain,Skin Lesions,Fever,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Weight Loss,Fever,,5 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,3 days,Feline Infectious Peritonitis
+Cat,Sneezing,Fever,Abdominal Pain,,2 weeks,Feline Infectious Peritonitis
+Cat,Red Eyes,Abdominal Pain,Fever,,5 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 day,Feline Infectious Peritonitis
+Cat,Fever,Vomiting,Diarrhea,Abdominal Pain,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 month,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,5 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Lethargy,Abdominal Pain,,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Drooling,,1 day,Feline Infectious Peritonitis
+Cat,Itching,Abdominal Pain,Fever,,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,2 weeks,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,4 days,Feline Infectious Peritonitis
+Cat,Bad Breath,Fever,Abdominal Pain,,1 day,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 week,Feline Infectious Peritonitis
+Cat,Hair Loss,Fever,Abdominal Pain,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Drooling,Red Eyes,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Frequent Urination,Abdominal Pain,,1 day,Feline Infectious Peritonitis
+Cat,Fever,Frequent Urination,Abdominal Pain,,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Coughing,Fever,Scratching,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Weight Loss,Fever,,2 weeks,Feline Infectious Peritonitis
+Cat,Frequent Urination,Fever,Coughing,Abdominal Pain,2 weeks,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Jaundice,Skin Lesions,6 days,Feline Infectious Peritonitis
+Cat,Fever,Loss of Appetite,Drooling,Abdominal Pain,3 days,Feline Infectious Peritonitis
+Cat,Frequent Urination,Fever,Lethargy,Abdominal Pain,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Red Eyes,,3 days,Feline Infectious Peritonitis
+Cat,Weight Loss,Abdominal Pain,Diarrhea,Fever,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Skin Lesions,,5 days,Feline Infectious Peritonitis
+Cat,Jaundice,Coughing,Abdominal Pain,Fever,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Itching,Abdominal Pain,Loss of Appetite,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Excessive Thirst,Diarrhea,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 month,Feline Infectious Peritonitis
+Cat,Weight Loss,Fever,Red Eyes,Abdominal Pain,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Diarrhea,Eye Discharge,5 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Weight Loss,Bad Breath,Fever,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,3 days,Feline Infectious Peritonitis
+Cat,Hair Loss,Abdominal Pain,Fever,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Skin Lesions,,2 weeks,Feline Infectious Peritonitis
+Cat,Frequent Urination,Abdominal Pain,Fever,,2 days,Feline Infectious Peritonitis
+Cat,Skin Lesions,Fever,Abdominal Pain,,2 days,Feline Infectious Peritonitis
+Cat,Excessive Thirst,Abdominal Pain,Fever,Skin Lesions,1 month,Feline Infectious Peritonitis
+Cat,Fever,Itching,Abdominal Pain,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Hair Loss,Weight Loss,2 weeks,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Hair Loss,Sneezing,Fever,1 day,Feline Infectious Peritonitis
+Cat,Red Eyes,Fever,Abdominal Pain,,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Diarrhea,Fever,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Coughing,,1 day,Feline Infectious Peritonitis
+Cat,Loss of Appetite,Skin Lesions,Abdominal Pain,Fever,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Drooling,,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Bad Breath,Fever,,2 days,Feline Infectious Peritonitis
+Cat,Scratching,Fever,Abdominal Pain,Diarrhea,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Itching,Abdominal Pain,Weight Loss,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,5 days,Feline Infectious Peritonitis
+Cat,Excessive Thirst,Abdominal Pain,Fever,Weight Loss,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Diarrhea,Fever,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,6 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Weight Loss,Fever,,6 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,2 weeks,Feline Infectious Peritonitis
+Cat,Jaundice,Fever,Abdominal Pain,Diarrhea,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Bad Breath,Weight Loss,1 month,Feline Infectious Peritonitis
+Cat,Fever,Hair Loss,Abdominal Pain,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,4 days,Feline Infectious Peritonitis
+Cat,Bad Breath,Fever,Sneezing,Abdominal Pain,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Drooling,Lethargy,Fever,1 week,Feline Infectious Peritonitis
+Cat,Excessive Thirst,Abdominal Pain,Fever,Frequent Urination,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Loss of Appetite,Skin Lesions,Fever,6 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Itching,,2 weeks,Feline Infectious Peritonitis
+Cat,Loss of Appetite,Fever,Abdominal Pain,Drooling,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Skin Lesions,Abdominal Pain,Fever,Hair Loss,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,3 days,Feline Infectious Peritonitis
+Cat,Bad Breath,Frequent Urination,Abdominal Pain,Fever,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,3 days,Feline Infectious Peritonitis
+Cat,Scratching,Fever,Abdominal Pain,Red Eyes,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Sneezing,Abdominal Pain,Fever,,1 week,Feline Infectious Peritonitis
+Cat,Diarrhea,Abdominal Pain,Fever,Excessive Thirst,6 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Jaundice,Fever,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Scratching,Jaundice,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 month,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 weeks,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Hair Loss,Frequent Urination,5 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Eye Discharge,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 day,Feline Infectious Peritonitis
+Cat,Bad Breath,Fever,Abdominal Pain,Loss of Appetite,3 days,Feline Infectious Peritonitis
+Cat,Fever,Drooling,Sneezing,Abdominal Pain,4 days,Feline Infectious Peritonitis
+Cat,Diarrhea,Abdominal Pain,Itching,Fever,1 day,Feline Infectious Peritonitis
+Cat,Eye Discharge,Loss of Appetite,Abdominal Pain,Fever,6 days,Feline Infectious Peritonitis
+Cat,Coughing,Abdominal Pain,Fever,,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Drooling,Fever,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Scratching,Abdominal Pain,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 month,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Vomiting,Fever,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Hair Loss,Eye Discharge,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Weight Loss,Fever,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,6 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Excessive Thirst,Drooling,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 day,Feline Infectious Peritonitis
+Cat,Fever,Hair Loss,Abdominal Pain,,3 days,Feline Infectious Peritonitis
+Cat,Red Eyes,Fever,Abdominal Pain,Frequent Urination,5 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Vomiting,,5 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Drooling,,1 day,Feline Infectious Peritonitis
+Cat,Lethargy,Excessive Thirst,Abdominal Pain,Fever,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Coughing,Bad Breath,Fever,6 days,Feline Infectious Peritonitis
+Cat,Jaundice,Abdominal Pain,Fever,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Jaundice,Sneezing,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Scratching,Fever,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,5 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Sneezing,Fever,Loss of Appetite,1 week,Feline Infectious Peritonitis
+Cat,Diarrhea,Fever,Abdominal Pain,Hair Loss,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,6 days,Feline Infectious Peritonitis
+Cat,Weight Loss,Abdominal Pain,Fever,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,4 days,Feline Infectious Peritonitis
+Cat,Scratching,Fever,Abdominal Pain,Sneezing,1 month,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 week,Feline Infectious Peritonitis
+Cat,Scratching,Sneezing,Fever,Abdominal Pain,3 days,Feline Infectious Peritonitis
+Cat,Excessive Thirst,Fever,Sneezing,Abdominal Pain,1 month,Feline Infectious Peritonitis
+Cat,Hair Loss,Fever,Abdominal Pain,,3 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Frequent Urination,Scratching,Fever,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Red Eyes,Bad Breath,2 weeks,Feline Infectious Peritonitis
+Cat,Sneezing,Abdominal Pain,Fever,Skin Lesions,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Frequent Urination,,3 days,Feline Infectious Peritonitis
+Cat,Loss of Appetite,Fever,Coughing,Abdominal Pain,1 month,Feline Infectious Peritonitis
+Cat,Fever,Excessive Thirst,Skin Lesions,Abdominal Pain,2 weeks,Feline Infectious Peritonitis
+Cat,Fever,Coughing,Abdominal Pain,,4 days,Feline Infectious Peritonitis
+Cat,Frequent Urination,Fever,Abdominal Pain,Vomiting,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,6 days,Feline Infectious Peritonitis
+Cat,Coughing,Abdominal Pain,Fever,,5 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Drooling,Frequent Urination,Fever,3 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Eye Discharge,Bad Breath,5 days,Feline Infectious Peritonitis
+Cat,Diarrhea,Fever,Abdominal Pain,Scratching,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Frequent Urination,,2 weeks,Feline Infectious Peritonitis
+Cat,Coughing,Abdominal Pain,Bad Breath,Fever,1 month,Feline Infectious Peritonitis
+Cat,Red Eyes,Abdominal Pain,Fever,,3 days,Feline Infectious Peritonitis
+Cat,Jaundice,Fever,Sneezing,Abdominal Pain,4 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Skin Lesions,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 month,Feline Infectious Peritonitis
+Cat,Scratching,Fever,Abdominal Pain,Drooling,4 days,Feline Infectious Peritonitis
+Cat,Eye Discharge,Abdominal Pain,Fever,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Coughing,Fever,Itching,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,2 days,Feline Infectious Peritonitis
+Cat,Frequent Urination,Abdominal Pain,Fever,,5 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Red Eyes,Fever,,1 day,Feline Infectious Peritonitis
+Cat,Jaundice,Abdominal Pain,Fever,,1 week,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,Hair Loss,Coughing,2 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Weight Loss,,2 weeks,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Loss of Appetite,,6 days,Feline Infectious Peritonitis
+Cat,Frequent Urination,Abdominal Pain,Weight Loss,Fever,5 days,Feline Infectious Peritonitis
+Cat,Fever,Skin Lesions,Abdominal Pain,Vomiting,1 week,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,2 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 day,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Fever,Bad Breath,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Eye Discharge,Abdominal Pain,,6 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,4 days,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,6 days,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Itching,Scratching,Fever,1 month,Feline Infectious Peritonitis
+Cat,Scratching,Bad Breath,Abdominal Pain,Fever,1 day,Feline Infectious Peritonitis
+Cat,Fever,Abdominal Pain,,,1 month,Feline Infectious Peritonitis
+Cat,Abdominal Pain,Bad Breath,Fever,Scratching,1 day,Feline Infectious Peritonitis
+Cat,Fever,Frequent Urination,Bad Breath,Drooling,1 month,Dental Disease
+Cat,Drooling,Bad Breath,,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,6 days,Dental Disease
+Cat,Frequent Urination,Bad Breath,Drooling,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,,,2 weeks,Dental Disease
+Cat,Drooling,Bad Breath,Loss of Appetite,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,5 days,Dental Disease
+Cat,Bad Breath,Sneezing,Drooling,,3 days,Dental Disease
+Cat,Bad Breath,Drooling,Scratching,Sneezing,1 month,Dental Disease
+Cat,Drooling,Coughing,Bad Breath,,1 day,Dental Disease
+Cat,Bad Breath,Drooling,Weight Loss,,1 day,Dental Disease
+Cat,Bad Breath,Drooling,,,3 days,Dental Disease
+Cat,Drooling,Eye Discharge,Sneezing,Bad Breath,5 days,Dental Disease
+Cat,Bad Breath,Lethargy,Drooling,Abdominal Pain,2 days,Dental Disease
+Cat,Bad Breath,Drooling,Weight Loss,,5 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Excessive Thirst,Jaundice,Bad Breath,Drooling,1 week,Dental Disease
+Cat,Jaundice,Bad Breath,Drooling,,2 days,Dental Disease
+Cat,Drooling,Bad Breath,Frequent Urination,,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,3 days,Dental Disease
+Cat,Drooling,Bad Breath,Sneezing,Loss of Appetite,1 week,Dental Disease
+Cat,Bad Breath,Loss of Appetite,Drooling,Frequent Urination,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,2 weeks,Dental Disease
+Cat,Drooling,Scratching,Bad Breath,,2 days,Dental Disease
+Cat,Coughing,Bad Breath,Red Eyes,Drooling,1 day,Dental Disease
+Cat,Sneezing,Drooling,Bad Breath,,5 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 week,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,Frequent Urination,Diarrhea,1 month,Dental Disease
+Cat,Red Eyes,Itching,Drooling,Bad Breath,2 weeks,Dental Disease
+Cat,Bad Breath,Drooling,,,5 days,Dental Disease
+Cat,Drooling,Bad Breath,,,2 weeks,Dental Disease
+Cat,Vomiting,Bad Breath,Drooling,Diarrhea,5 days,Dental Disease
+Cat,Hair Loss,Drooling,Bad Breath,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 week,Dental Disease
+Cat,Bad Breath,Drooling,,,2 days,Dental Disease
+Cat,Drooling,Hair Loss,Excessive Thirst,Bad Breath,4 days,Dental Disease
+Cat,Abdominal Pain,Bad Breath,Jaundice,Drooling,5 days,Dental Disease
+Cat,Bad Breath,Drooling,Jaundice,Sneezing,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,5 days,Dental Disease
+Cat,Bad Breath,Drooling,,,3 days,Dental Disease
+Cat,Drooling,Itching,Bad Breath,Jaundice,2 weeks,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,Weight Loss,,1 week,Dental Disease
+Cat,Bad Breath,Drooling,,,1 day,Dental Disease
+Cat,Skin Lesions,Drooling,Bad Breath,,4 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 week,Dental Disease
+Cat,Bad Breath,Drooling,,,5 days,Dental Disease
+Cat,Sneezing,Drooling,Weight Loss,Bad Breath,1 day,Dental Disease
+Cat,Bad Breath,Drooling,Itching,,4 days,Dental Disease
+Cat,Frequent Urination,Drooling,Bad Breath,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,,,4 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 month,Dental Disease
+Cat,Drooling,Sneezing,Bad Breath,,1 month,Dental Disease
+Cat,Drooling,Loss of Appetite,Bad Breath,Diarrhea,5 days,Dental Disease
+Cat,Hair Loss,Bad Breath,Drooling,,5 days,Dental Disease
+Cat,Bad Breath,Excessive Thirst,Frequent Urination,Drooling,5 days,Dental Disease
+Cat,Drooling,Bad Breath,,,5 days,Dental Disease
+Cat,Bad Breath,Weight Loss,Drooling,Diarrhea,2 weeks,Dental Disease
+Cat,Bad Breath,Eye Discharge,Excessive Thirst,Drooling,6 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 day,Dental Disease
+Cat,Drooling,Bad Breath,Loss of Appetite,,3 days,Dental Disease
+Cat,Lethargy,Bad Breath,Drooling,,1 day,Dental Disease
+Cat,Bad Breath,Drooling,,,4 days,Dental Disease
+Cat,Drooling,Bad Breath,Sneezing,Weight Loss,1 week,Dental Disease
+Cat,Hair Loss,Bad Breath,Drooling,,1 day,Dental Disease
+Cat,Drooling,Bad Breath,Loss of Appetite,,1 week,Dental Disease
+Cat,Drooling,Eye Discharge,Bad Breath,,1 month,Dental Disease
+Cat,Bad Breath,Skin Lesions,Jaundice,Drooling,2 weeks,Dental Disease
+Cat,Bad Breath,Drooling,,,1 week,Dental Disease
+Cat,Drooling,Bad Breath,Weight Loss,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,Loss of Appetite,,3 days,Dental Disease
+Cat,Bad Breath,Frequent Urination,Drooling,,1 week,Dental Disease
+Cat,Weight Loss,Bad Breath,Drooling,,1 week,Dental Disease
+Cat,Skin Lesions,Frequent Urination,Drooling,Bad Breath,3 days,Dental Disease
+Cat,Bad Breath,Drooling,Excessive Thirst,Abdominal Pain,1 week,Dental Disease
+Cat,Drooling,Bad Breath,,,5 days,Dental Disease
+Cat,Jaundice,Bad Breath,Weight Loss,Drooling,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,2 days,Dental Disease
+Cat,Drooling,Bad Breath,,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 month,Dental Disease
+Cat,Itching,Bad Breath,Fever,Drooling,5 days,Dental Disease
+Cat,Bad Breath,Lethargy,Drooling,Loss of Appetite,5 days,Dental Disease
+Cat,Drooling,Eye Discharge,Fever,Bad Breath,4 days,Dental Disease
+Cat,Bad Breath,Drooling,,,6 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,,,2 weeks,Dental Disease
+Cat,Drooling,Skin Lesions,Bad Breath,Diarrhea,1 day,Dental Disease
+Cat,Bad Breath,Drooling,,,1 week,Dental Disease
+Cat,Fever,Drooling,Bad Breath,,2 weeks,Dental Disease
+Cat,Frequent Urination,Bad Breath,Drooling,Skin Lesions,5 days,Dental Disease
+Cat,Frequent Urination,Bad Breath,Eye Discharge,Drooling,6 days,Dental Disease
+Cat,Bad Breath,Weight Loss,Drooling,,1 week,Dental Disease
+Cat,Drooling,Bad Breath,Itching,,4 days,Dental Disease
+Cat,Vomiting,Bad Breath,Drooling,,1 week,Dental Disease
+Cat,Bad Breath,Drooling,Lethargy,,1 week,Dental Disease
+Cat,Drooling,Loss of Appetite,Bad Breath,,6 days,Dental Disease
+Cat,Bad Breath,Drooling,,,5 days,Dental Disease
+Cat,Bad Breath,Drooling,,,2 weeks,Dental Disease
+Cat,Bad Breath,Drooling,,,1 day,Dental Disease
+Cat,Drooling,Bad Breath,Abdominal Pain,Diarrhea,2 days,Dental Disease
+Cat,Bad Breath,Drooling,Weight Loss,Abdominal Pain,3 days,Dental Disease
+Cat,Drooling,Excessive Thirst,Bad Breath,Frequent Urination,6 days,Dental Disease
+Cat,Bad Breath,Drooling,,,6 days,Dental Disease
+Cat,Bad Breath,Drooling,,,6 days,Dental Disease
+Cat,Lethargy,Bad Breath,Hair Loss,Drooling,5 days,Dental Disease
+Cat,Hair Loss,Drooling,Vomiting,Bad Breath,6 days,Dental Disease
+Cat,Drooling,Bad Breath,,,6 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 week,Dental Disease
+Cat,Fever,Drooling,Vomiting,Bad Breath,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,5 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Drooling,Bad Breath,Fever,Abdominal Pain,2 weeks,Dental Disease
+Cat,Drooling,Eye Discharge,Bad Breath,Frequent Urination,1 day,Dental Disease
+Cat,Bad Breath,Frequent Urination,Eye Discharge,Drooling,4 days,Dental Disease
+Cat,Bad Breath,Drooling,,,4 days,Dental Disease
+Cat,Fever,Drooling,Itching,Bad Breath,3 days,Dental Disease
+Cat,Drooling,Bad Breath,Abdominal Pain,,1 month,Dental Disease
+Cat,Bad Breath,Drooling,Excessive Thirst,,6 days,Dental Disease
+Cat,Scratching,Bad Breath,Drooling,,3 days,Dental Disease
+Cat,Drooling,Bad Breath,,,2 days,Dental Disease
+Cat,Drooling,Excessive Thirst,Bad Breath,,2 days,Dental Disease
+Cat,Weight Loss,Drooling,Bad Breath,Eye Discharge,4 days,Dental Disease
+Cat,Bad Breath,Drooling,Sneezing,,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,2 weeks,Dental Disease
+Cat,Bad Breath,Drooling,Hair Loss,Skin Lesions,4 days,Dental Disease
+Cat,Drooling,Itching,Bad Breath,Loss of Appetite,1 week,Dental Disease
+Cat,Bad Breath,Drooling,,,1 week,Dental Disease
+Cat,Drooling,Fever,Bad Breath,Sneezing,6 days,Dental Disease
+Cat,Drooling,Bad Breath,Itching,,1 day,Dental Disease
+Cat,Bad Breath,Jaundice,Drooling,Eye Discharge,1 week,Dental Disease
+Cat,Bad Breath,Drooling,Frequent Urination,,5 days,Dental Disease
+Cat,Coughing,Bad Breath,Excessive Thirst,Drooling,1 week,Dental Disease
+Cat,Drooling,Bad Breath,,,3 days,Dental Disease
+Cat,Jaundice,Drooling,Skin Lesions,Bad Breath,1 week,Dental Disease
+Cat,Drooling,Bad Breath,Loss of Appetite,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 week,Dental Disease
+Cat,Bad Breath,Vomiting,Drooling,,1 day,Dental Disease
+Cat,Itching,Bad Breath,Drooling,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,6 days,Dental Disease
+Cat,Diarrhea,Red Eyes,Drooling,Bad Breath,2 weeks,Dental Disease
+Cat,Bad Breath,Drooling,Red Eyes,,1 month,Dental Disease
+Cat,Jaundice,Diarrhea,Bad Breath,Drooling,2 days,Dental Disease
+Cat,Bad Breath,Eye Discharge,Drooling,Hair Loss,4 days,Dental Disease
+Cat,Jaundice,Bad Breath,Drooling,,3 days,Dental Disease
+Cat,Bad Breath,Drooling,Lethargy,,2 weeks,Dental Disease
+Cat,Bad Breath,Drooling,Skin Lesions,,4 days,Dental Disease
+Cat,Drooling,Bad Breath,Hair Loss,,1 month,Dental Disease
+Cat,Coughing,Bad Breath,Fever,Drooling,1 week,Dental Disease
+Cat,Coughing,Red Eyes,Bad Breath,Drooling,1 month,Dental Disease
+Cat,Itching,Bad Breath,Drooling,Hair Loss,3 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 week,Dental Disease
+Cat,Sneezing,Bad Breath,Frequent Urination,Drooling,5 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 day,Dental Disease
+Cat,Bad Breath,Excessive Thirst,Eye Discharge,Drooling,1 day,Dental Disease
+Cat,Bad Breath,Eye Discharge,Skin Lesions,Drooling,1 week,Dental Disease
+Cat,Eye Discharge,Drooling,Bad Breath,,5 days,Dental Disease
+Cat,Bad Breath,Drooling,,,2 days,Dental Disease
+Cat,Vomiting,Bad Breath,Excessive Thirst,Drooling,1 day,Dental Disease
+Cat,Drooling,Bad Breath,Vomiting,,2 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 day,Dental Disease
+Cat,Bad Breath,Jaundice,Drooling,,3 days,Dental Disease
+Cat,Drooling,Red Eyes,Bad Breath,,2 days,Dental Disease
+Cat,Bad Breath,Drooling,,,1 month,Dental Disease
+Cat,Hair Loss,Bad Breath,Drooling,,1 week,Dental Disease
+Cat,Excessive Thirst,Sneezing,Drooling,Bad Breath,4 days,Dental Disease
+Cat,Lethargy,Drooling,Bad Breath,Scratching,2 days,Dental Disease
+Cat,Drooling,Bad Breath,,,4 days,Dental Disease
+Cat,Bad Breath,Drooling,Abdominal Pain,,1 week,Dental Disease
+Cat,Weight Loss,Drooling,Bad Breath,Abdominal Pain,4 days,Dental Disease
+Cat,Bad Breath,Drooling,,,4 days,Dental Disease
+Cat,Drooling,Loss of Appetite,Fever,Bad Breath,2 days,Dental Disease
+Cat,Bad Breath,Drooling,Fever,Frequent Urination,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,1 day,Dental Disease
+Cat,Bad Breath,Drooling,Red Eyes,Scratching,5 days,Dental Disease
+Cat,Eye Discharge,Drooling,Bad Breath,,3 days,Dental Disease
+Cat,Bad Breath,Drooling,,,3 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Bad Breath,Drooling,,,4 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 week,Dental Disease
+Cat,Scratching,Drooling,Bad Breath,,5 days,Dental Disease
+Cat,Drooling,Vomiting,Bad Breath,Eye Discharge,6 days,Dental Disease
+Cat,Bad Breath,Drooling,Skin Lesions,Itching,1 week,Dental Disease
+Cat,Skin Lesions,Drooling,Bad Breath,,5 days,Dental Disease
+Cat,Abdominal Pain,Bad Breath,Drooling,Eye Discharge,1 day,Dental Disease
+Cat,Bad Breath,Drooling,,,6 days,Dental Disease
+Cat,Drooling,Scratching,Bad Breath,,2 weeks,Dental Disease
+Cat,Abdominal Pain,Loss of Appetite,Bad Breath,Drooling,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,1 month,Dental Disease
+Cat,Itching,Drooling,Bad Breath,,2 days,Dental Disease
+Cat,Itching,Drooling,Bad Breath,Fever,2 weeks,Dental Disease
+Cat,Skin Lesions,Bad Breath,Drooling,Hair Loss,3 days,Dental Disease
+Cat,Drooling,Bad Breath,,,1 day,Dental Disease
+Cat,Drooling,Bad Breath,,,5 days,Dental Disease
+Cat,Weight Loss,Bad Breath,Excessive Thirst,Drooling,4 days,Dental Disease
+Cat,Bad Breath,Drooling,Red Eyes,,1 week,Dental Disease
+Cat,Bad Breath,Drooling,,,4 days,Dental Disease
+Cat,Drooling,Loss of Appetite,Bad Breath,Itching,3 days,Dental Disease
+Cat,Sneezing,Bad Breath,Drooling,Vomiting,1 month,Dental Disease
+Cat,Drooling,Jaundice,Lethargy,Scratching,3 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 week,Liver Disease
+Cat,Jaundice,Lethargy,Diarrhea,,6 days,Liver Disease
+Cat,Jaundice,Lethargy,Hair Loss,,1 day,Liver Disease
+Cat,Lethargy,Jaundice,,,5 days,Liver Disease
+Cat,Abdominal Pain,Frequent Urination,Jaundice,Lethargy,2 days,Liver Disease
+Cat,Lethargy,Bad Breath,Jaundice,,1 day,Liver Disease
+Cat,Frequent Urination,Lethargy,Jaundice,,5 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 month,Liver Disease
+Cat,Jaundice,Scratching,Lethargy,Abdominal Pain,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,5 days,Liver Disease
+Cat,Lethargy,Jaundice,Diarrhea,Loss of Appetite,5 days,Liver Disease
+Cat,Jaundice,Lethargy,Fever,,1 week,Liver Disease
+Cat,Jaundice,Lethargy,Loss of Appetite,,2 days,Liver Disease
+Cat,Jaundice,Abdominal Pain,Lethargy,Red Eyes,1 month,Liver Disease
+Cat,Excessive Thirst,Jaundice,Lethargy,,3 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 days,Liver Disease
+Cat,Lethargy,Sneezing,Eye Discharge,Jaundice,6 days,Liver Disease
+Cat,Weight Loss,Jaundice,Lethargy,Skin Lesions,3 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 day,Liver Disease
+Cat,Coughing,Red Eyes,Lethargy,Jaundice,4 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 month,Liver Disease
+Cat,Hair Loss,Jaundice,Lethargy,,2 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Abdominal Pain,Jaundice,Lethargy,Diarrhea,5 days,Liver Disease
+Cat,Jaundice,Lethargy,,,5 days,Liver Disease
+Cat,Jaundice,Hair Loss,Lethargy,,6 days,Liver Disease
+Cat,Diarrhea,Lethargy,Jaundice,,1 month,Liver Disease
+Cat,Lethargy,Diarrhea,Jaundice,Coughing,1 month,Liver Disease
+Cat,Jaundice,Lethargy,Fever,,5 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 week,Liver Disease
+Cat,Jaundice,Lethargy,Hair Loss,,1 week,Liver Disease
+Cat,Jaundice,Lethargy,,,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Jaundice,Lethargy,,,5 days,Liver Disease
+Cat,Bad Breath,Hair Loss,Jaundice,Lethargy,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,2 days,Liver Disease
+Cat,Weight Loss,Jaundice,Lethargy,Coughing,1 day,Liver Disease
+Cat,Lethargy,Jaundice,,,5 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 day,Liver Disease
+Cat,Lethargy,Jaundice,,,4 days,Liver Disease
+Cat,Skin Lesions,Red Eyes,Lethargy,Jaundice,5 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Lethargy,Jaundice,,,3 days,Liver Disease
+Cat,Abdominal Pain,Jaundice,Lethargy,Sneezing,4 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 month,Liver Disease
+Cat,Jaundice,Fever,Sneezing,Lethargy,5 days,Liver Disease
+Cat,Jaundice,Eye Discharge,Lethargy,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,Abdominal Pain,,6 days,Liver Disease
+Cat,Jaundice,Abdominal Pain,Lethargy,Hair Loss,3 days,Liver Disease
+Cat,Lethargy,Jaundice,Skin Lesions,,6 days,Liver Disease
+Cat,Itching,Jaundice,Lethargy,Sneezing,3 days,Liver Disease
+Cat,Abdominal Pain,Jaundice,Lethargy,Red Eyes,2 days,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Jaundice,Lethargy,Abdominal Pain,,1 week,Liver Disease
+Cat,Weight Loss,Jaundice,Lethargy,,4 days,Liver Disease
+Cat,Jaundice,Vomiting,Lethargy,,4 days,Liver Disease
+Cat,Jaundice,Lethargy,Excessive Thirst,Frequent Urination,5 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 month,Liver Disease
+Cat,Jaundice,Lethargy,,,2 weeks,Liver Disease
+Cat,Lethargy,Abdominal Pain,Jaundice,,1 day,Liver Disease
+Cat,Scratching,Jaundice,Lethargy,Fever,3 days,Liver Disease
+Cat,Jaundice,Frequent Urination,Lethargy,,1 day,Liver Disease
+Cat,Diarrhea,Lethargy,Jaundice,,5 days,Liver Disease
+Cat,Bad Breath,Lethargy,Jaundice,,4 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 month,Liver Disease
+Cat,Lethargy,Jaundice,,,5 days,Liver Disease
+Cat,Coughing,Jaundice,Lethargy,,5 days,Liver Disease
+Cat,Jaundice,Lethargy,Weight Loss,,1 day,Liver Disease
+Cat,Lethargy,Diarrhea,Drooling,Jaundice,4 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 days,Liver Disease
+Cat,Vomiting,Lethargy,Bad Breath,Jaundice,2 weeks,Liver Disease
+Cat,Loss of Appetite,Jaundice,Lethargy,,4 days,Liver Disease
+Cat,Hair Loss,Lethargy,Jaundice,,1 week,Liver Disease
+Cat,Lethargy,Eye Discharge,Loss of Appetite,Jaundice,2 weeks,Liver Disease
+Cat,Fever,Lethargy,Frequent Urination,Jaundice,6 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 week,Liver Disease
+Cat,Diarrhea,Lethargy,Jaundice,,1 day,Liver Disease
+Cat,Jaundice,Lethargy,,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,Bad Breath,,4 days,Liver Disease
+Cat,Jaundice,Lethargy,,,6 days,Liver Disease
+Cat,Frequent Urination,Jaundice,Lethargy,,1 month,Liver Disease
+Cat,Lethargy,Jaundice,,,4 days,Liver Disease
+Cat,Lethargy,Jaundice,Diarrhea,,2 weeks,Liver Disease
+Cat,Coughing,Skin Lesions,Jaundice,Lethargy,2 days,Liver Disease
+Cat,Jaundice,Lethargy,,,6 days,Liver Disease
+Cat,Jaundice,Skin Lesions,Loss of Appetite,Lethargy,6 days,Liver Disease
+Cat,Diarrhea,Jaundice,Lethargy,,3 days,Liver Disease
+Cat,Jaundice,Hair Loss,Lethargy,Weight Loss,5 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Frequent Urination,Jaundice,Lethargy,,4 days,Liver Disease
+Cat,Scratching,Lethargy,Jaundice,,3 days,Liver Disease
+Cat,Lethargy,Jaundice,Diarrhea,,2 weeks,Liver Disease
+Cat,Jaundice,Diarrhea,Fever,Lethargy,5 days,Liver Disease
+Cat,Drooling,Jaundice,Lethargy,,4 days,Liver Disease
+Cat,Jaundice,Lethargy,,,2 weeks,Liver Disease
+Cat,Lethargy,Drooling,Jaundice,,6 days,Liver Disease
+Cat,Jaundice,Lethargy,,,3 days,Liver Disease
+Cat,Sneezing,Jaundice,Lethargy,,4 days,Liver Disease
+Cat,Jaundice,Lethargy,,,2 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 day,Liver Disease
+Cat,Jaundice,Itching,Lethargy,,2 days,Liver Disease
+Cat,Jaundice,Lethargy,Eye Discharge,Diarrhea,1 day,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Diarrhea,Jaundice,Lethargy,Excessive Thirst,3 days,Liver Disease
+Cat,Jaundice,Lethargy,Abdominal Pain,,6 days,Liver Disease
+Cat,Abdominal Pain,Jaundice,Lethargy,,1 week,Liver Disease
+Cat,Jaundice,Hair Loss,Lethargy,,1 month,Liver Disease
+Cat,Abdominal Pain,Jaundice,Lethargy,,3 days,Liver Disease
+Cat,Jaundice,Lethargy,Excessive Thirst,,3 days,Liver Disease
+Cat,Lethargy,Jaundice,,,5 days,Liver Disease
+Cat,Lethargy,Jaundice,Diarrhea,,1 week,Liver Disease
+Cat,Weight Loss,Excessive Thirst,Lethargy,Jaundice,3 days,Liver Disease
+Cat,Lethargy,Diarrhea,Jaundice,Hair Loss,4 days,Liver Disease
+Cat,Scratching,Jaundice,Diarrhea,Lethargy,2 weeks,Liver Disease
+Cat,Jaundice,Red Eyes,Weight Loss,Lethargy,1 day,Liver Disease
+Cat,Jaundice,Coughing,Fever,Lethargy,1 week,Liver Disease
+Cat,Jaundice,Lethargy,Loss of Appetite,,2 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 days,Liver Disease
+Cat,Sneezing,Coughing,Lethargy,Jaundice,3 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 day,Liver Disease
+Cat,Jaundice,Lethargy,Fever,Abdominal Pain,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,4 days,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Lethargy,Hair Loss,Jaundice,,6 days,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Abdominal Pain,Jaundice,Lethargy,Weight Loss,4 days,Liver Disease
+Cat,Lethargy,Sneezing,Jaundice,Fever,3 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,,,1 day,Liver Disease
+Cat,Lethargy,Frequent Urination,Jaundice,,1 month,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Hair Loss,Lethargy,Jaundice,,6 days,Liver Disease
+Cat,Weight Loss,Frequent Urination,Jaundice,Lethargy,1 month,Liver Disease
+Cat,Lethargy,Jaundice,,,1 day,Liver Disease
+Cat,Jaundice,Sneezing,Lethargy,,4 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,Frequent Urination,Diarrhea,4 days,Liver Disease
+Cat,Jaundice,Lethargy,,,6 days,Liver Disease
+Cat,Drooling,Lethargy,Jaundice,,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,1 day,Liver Disease
+Cat,Jaundice,Vomiting,Lethargy,,1 day,Liver Disease
+Cat,Lethargy,Frequent Urination,Jaundice,,2 days,Liver Disease
+Cat,Jaundice,Abdominal Pain,Hair Loss,Lethargy,1 week,Liver Disease
+Cat,Jaundice,Lethargy,,,5 days,Liver Disease
+Cat,Jaundice,Lethargy,,,2 days,Liver Disease
+Cat,Frequent Urination,Diarrhea,Lethargy,Jaundice,3 days,Liver Disease
+Cat,Lethargy,Jaundice,,,2 weeks,Liver Disease
+Cat,Jaundice,Lethargy,,,3 days,Liver Disease
+Cat,Lethargy,Sneezing,Fever,Jaundice,3 days,Liver Disease
+Cat,Jaundice,Lethargy,Scratching,,2 days,Liver Disease
+Cat,Lethargy,Itching,Jaundice,Loss of Appetite,3 days,Liver Disease
+Cat,Bad Breath,Jaundice,Lethargy,Vomiting,1 day,Liver Disease
+Cat,Jaundice,Lethargy,,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,Drooling,,2 days,Liver Disease
+Cat,Lethargy,Coughing,Jaundice,,4 days,Liver Disease
+Cat,Lethargy,Bad Breath,Jaundice,Loss of Appetite,2 weeks,Liver Disease
+Cat,Jaundice,Lethargy,Excessive Thirst,Coughing,1 day,Liver Disease
+Cat,Jaundice,Lethargy,,,1 month,Liver Disease
+Cat,Hair Loss,Jaundice,Lethargy,,6 days,Liver Disease
+Cat,Jaundice,Weight Loss,Lethargy,,2 weeks,Liver Disease
+Cat,Jaundice,Red Eyes,Lethargy,,1 month,Liver Disease
+Cat,Jaundice,Lethargy,,,5 days,Liver Disease
+Cat,Skin Lesions,Lethargy,Jaundice,Drooling,1 month,Liver Disease
+Cat,Jaundice,Diarrhea,Lethargy,,1 day,Liver Disease
+Cat,Jaundice,Itching,Lethargy,,6 days,Liver Disease
+Cat,Jaundice,Lethargy,Skin Lesions,,1 month,Liver Disease
+Cat,Jaundice,Lethargy,,,1 day,Liver Disease
+Cat,Jaundice,Bad Breath,Lethargy,,3 days,Liver Disease
+Cat,Jaundice,Lethargy,,,2 weeks,Liver Disease
+Cat,Lethargy,Jaundice,,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,Drooling,Abdominal Pain,3 days,Liver Disease
+Cat,Lethargy,Jaundice,Fever,,1 week,Liver Disease
+Cat,Jaundice,Lethargy,Frequent Urination,,5 days,Liver Disease
+Cat,Jaundice,Vomiting,Lethargy,Drooling,4 days,Liver Disease
+Cat,Weight Loss,Jaundice,Lethargy,Fever,1 day,Liver Disease
+Cat,Scratching,Jaundice,Lethargy,,5 days,Liver Disease
+Cat,Lethargy,Jaundice,Frequent Urination,Diarrhea,4 days,Liver Disease
+Cat,Diarrhea,Jaundice,Lethargy,Itching,6 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 week,Liver Disease
+Cat,Lethargy,Jaundice,,,4 days,Liver Disease
+Cat,Lethargy,Jaundice,Sneezing,Diarrhea,2 days,Liver Disease
+Cat,Jaundice,Lethargy,,,1 month,Liver Disease
+Cat,Jaundice,Lethargy,,,3 days,Liver Disease
+Cat,Jaundice,Excessive Thirst,Lethargy,,2 weeks,Liver Disease
+Cat,Lethargy,Frequent Urination,Jaundice,,5 days,Liver Disease
+Cat,Jaundice,Bad Breath,Lethargy,,1 month,Liver Disease
+Cat,Jaundice,Sneezing,Bad Breath,Lethargy,4 days,Liver Disease
+Cat,Lethargy,Jaundice,,,6 days,Liver Disease
+Cat,Lethargy,Red Eyes,Bad Breath,Jaundice,3 days,Liver Disease
+Cat,Lethargy,Jaundice,,,1 month,Liver Disease
+Cat,Jaundice,Lethargy,,,2 days,Liver Disease
+Cat,Coughing,Lethargy,Jaundice,,5 days,Liver Disease
+Cat,Jaundice,Lethargy,,,5 days,Liver Disease
+Cat,Lethargy,Jaundice,Excessive Thirst,,4 days,Liver Disease
+Cat,Excessive Thirst,Skin Lesions,Jaundice,Lethargy,5 days,Liver Disease
+Cat,Jaundice,Lethargy,Itching,,3 days,Liver Disease
+Cat,Eye Discharge,Jaundice,Sneezing,Fever,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Jaundice,Sneezing,Abdominal Pain,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Lethargy,,2 days,Feline Viral Rhinotracheitis
+Cat,Drooling,Scratching,Sneezing,Eye Discharge,3 days,Feline Viral Rhinotracheitis
+Cat,Diarrhea,Sneezing,Hair Loss,Eye Discharge,4 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Weight Loss,Bad Breath,1 month,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Skin Lesions,Eye Discharge,,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Weight Loss,Diarrhea,Eye Discharge,5 days,Feline Viral Rhinotracheitis
+Cat,Drooling,Eye Discharge,Sneezing,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Red Eyes,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Scratching,Eye Discharge,Sneezing,,1 day,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Itching,,4 days,Feline Viral Rhinotracheitis
+Cat,Coughing,Eye Discharge,Sneezing,,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Hair Loss,Jaundice,5 days,Feline Viral Rhinotracheitis
+Cat,Abdominal Pain,Red Eyes,Eye Discharge,Sneezing,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Skin Lesions,Weight Loss,Sneezing,4 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 month,Feline Viral Rhinotracheitis
+Cat,Bad Breath,Eye Discharge,Lethargy,Sneezing,3 days,Feline Viral Rhinotracheitis
+Cat,Vomiting,Sneezing,Eye Discharge,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Sneezing,Lethargy,Eye Discharge,Itching,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Jaundice,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Fever,Eye Discharge,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Excessive Thirst,Eye Discharge,Skin Lesions,6 days,Feline Viral Rhinotracheitis
+Cat,Abdominal Pain,Eye Discharge,Sneezing,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Skin Lesions,Sneezing,,2 days,Feline Viral Rhinotracheitis
+Cat,Skin Lesions,Excessive Thirst,Sneezing,Eye Discharge,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 month,Feline Viral Rhinotracheitis
+Cat,Loss of Appetite,Sneezing,Eye Discharge,,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 day,Feline Viral Rhinotracheitis
+Cat,Sneezing,Diarrhea,Eye Discharge,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Excessive Thirst,Sneezing,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 month,Feline Viral Rhinotracheitis
+Cat,Skin Lesions,Eye Discharge,Sneezing,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Frequent Urination,Excessive Thirst,1 week,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 month,Feline Viral Rhinotracheitis
+Cat,Drooling,Sneezing,Eye Discharge,,2 days,Feline Viral Rhinotracheitis
+Cat,Red Eyes,Sneezing,Eye Discharge,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Scratching,Eye Discharge,Drooling,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Abdominal Pain,,1 month,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Abdominal Pain,Hair Loss,Eye Discharge,Sneezing,2 weeks,Feline Viral Rhinotracheitis
+Cat,Loss of Appetite,Eye Discharge,Sneezing,Fever,2 weeks,Feline Viral Rhinotracheitis
+Cat,Scratching,Sneezing,Eye Discharge,,6 days,Feline Viral Rhinotracheitis
+Cat,Vomiting,Eye Discharge,Sneezing,Diarrhea,5 days,Feline Viral Rhinotracheitis
+Cat,Loss of Appetite,Eye Discharge,Sneezing,Abdominal Pain,5 days,Feline Viral Rhinotracheitis
+Cat,Diarrhea,Eye Discharge,Sneezing,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Lethargy,Diarrhea,Eye Discharge,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Abdominal Pain,Sneezing,Scratching,1 week,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 day,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Coughing,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Scratching,,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Skin Lesions,Drooling,Eye Discharge,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Drooling,Skin Lesions,2 days,Feline Viral Rhinotracheitis
+Cat,Excessive Thirst,Sneezing,Eye Discharge,Itching,2 days,Feline Viral Rhinotracheitis
+Cat,Scratching,Eye Discharge,Fever,Sneezing,3 days,Feline Viral Rhinotracheitis
+Cat,Vomiting,Excessive Thirst,Eye Discharge,Sneezing,2 weeks,Feline Viral Rhinotracheitis
+Cat,Diarrhea,Sneezing,Eye Discharge,Hair Loss,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 day,Feline Viral Rhinotracheitis
+Cat,Frequent Urination,Sneezing,Fever,Eye Discharge,2 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Fever,,1 month,Feline Viral Rhinotracheitis
+Cat,Frequent Urination,Sneezing,Eye Discharge,,3 days,Feline Viral Rhinotracheitis
+Cat,Jaundice,Sneezing,Eye Discharge,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Skin Lesions,Eye Discharge,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Drooling,Sneezing,Eye Discharge,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Coughing,Sneezing,Eye Discharge,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Abdominal Pain,Diarrhea,1 day,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Scratching,Sneezing,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Sneezing,Diarrhea,Eye Discharge,Coughing,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Skin Lesions,Eye Discharge,,1 day,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 days,Feline Viral Rhinotracheitis
+Cat,Diarrhea,Sneezing,Bad Breath,Eye Discharge,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,4 days,Feline Viral Rhinotracheitis
+Cat,Vomiting,Eye Discharge,Sneezing,,3 days,Feline Viral Rhinotracheitis
+Cat,Fever,Eye Discharge,Sneezing,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Weight Loss,Eye Discharge,Sneezing,Hair Loss,1 day,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,4 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Jaundice,Sneezing,,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Vomiting,Eye Discharge,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 days,Feline Viral Rhinotracheitis
+Cat,Jaundice,Lethargy,Sneezing,Eye Discharge,6 days,Feline Viral Rhinotracheitis
+Cat,Hair Loss,Sneezing,Weight Loss,Eye Discharge,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Scratching,Abdominal Pain,Eye Discharge,2 weeks,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Vomiting,,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Fever,Red Eyes,1 month,Feline Viral Rhinotracheitis
+Cat,Jaundice,Eye Discharge,Sneezing,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 day,Feline Viral Rhinotracheitis
+Cat,Diarrhea,Sneezing,Eye Discharge,Coughing,1 month,Feline Viral Rhinotracheitis
+Cat,Hair Loss,Eye Discharge,Sneezing,Itching,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 days,Feline Viral Rhinotracheitis
+Cat,Skin Lesions,Red Eyes,Eye Discharge,Sneezing,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Jaundice,Sneezing,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 month,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 day,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,3 days,Feline Viral Rhinotracheitis
+Cat,Skin Lesions,Eye Discharge,Sneezing,Drooling,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Diarrhea,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Lethargy,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Excessive Thirst,Coughing,Eye Discharge,Sneezing,1 week,Feline Viral Rhinotracheitis
+Cat,Red Eyes,Sneezing,Frequent Urination,Eye Discharge,3 days,Feline Viral Rhinotracheitis
+Cat,Red Eyes,Eye Discharge,Sneezing,Excessive Thirst,3 days,Feline Viral Rhinotracheitis
+Cat,Weight Loss,Sneezing,Eye Discharge,,5 days,Feline Viral Rhinotracheitis
+Cat,Hair Loss,Eye Discharge,Frequent Urination,Sneezing,5 days,Feline Viral Rhinotracheitis
+Cat,Itching,Sneezing,Eye Discharge,,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Itching,Fever,Eye Discharge,2 days,Feline Viral Rhinotracheitis
+Cat,Vomiting,Eye Discharge,Sneezing,,1 month,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Coughing,,1 day,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Lethargy,,1 week,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Fever,Sneezing,,6 days,Feline Viral Rhinotracheitis
+Cat,Skin Lesions,Sneezing,Eye Discharge,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,6 days,Feline Viral Rhinotracheitis
+Cat,Coughing,Sneezing,Weight Loss,Eye Discharge,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 days,Feline Viral Rhinotracheitis
+Cat,Excessive Thirst,Weight Loss,Eye Discharge,Sneezing,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Abdominal Pain,Sneezing,,3 days,Feline Viral Rhinotracheitis
+Cat,Itching,Loss of Appetite,Sneezing,Eye Discharge,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Vomiting,,1 week,Feline Viral Rhinotracheitis
+Cat,Weight Loss,Sneezing,Eye Discharge,,4 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Itching,Sneezing,,1 day,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 day,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Frequent Urination,Fever,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Skin Lesions,Eye Discharge,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Sneezing,Hair Loss,Eye Discharge,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Weight Loss,Eye Discharge,Red Eyes,Sneezing,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Loss of Appetite,Sneezing,Excessive Thirst,Eye Discharge,3 days,Feline Viral Rhinotracheitis
+Cat,Scratching,Eye Discharge,Sneezing,,1 month,Feline Viral Rhinotracheitis
+Cat,Frequent Urination,Lethargy,Sneezing,Eye Discharge,6 days,Feline Viral Rhinotracheitis
+Cat,Bad Breath,Lethargy,Eye Discharge,Sneezing,4 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Excessive Thirst,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Abdominal Pain,Eye Discharge,,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Fever,Eye Discharge,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,6 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Loss of Appetite,Skin Lesions,Sneezing,Eye Discharge,6 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Fever,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,3 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Jaundice,Sneezing,Frequent Urination,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Skin Lesions,,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Weight Loss,Coughing,Sneezing,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Hair Loss,Eye Discharge,Sneezing,Diarrhea,1 week,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 month,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,Vomiting,,2 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,1 week,Feline Viral Rhinotracheitis
+Cat,Sneezing,Loss of Appetite,Eye Discharge,,1 month,Feline Viral Rhinotracheitis
+Cat,Coughing,Fever,Sneezing,Eye Discharge,2 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Itching,Fever,4 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Diarrhea,Eye Discharge,Itching,1 week,Feline Viral Rhinotracheitis
+Cat,Weight Loss,Eye Discharge,Drooling,Sneezing,6 days,Feline Viral Rhinotracheitis
+Cat,Bad Breath,Eye Discharge,Sneezing,,4 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,1 week,Feline Viral Rhinotracheitis
+Cat,Loss of Appetite,Eye Discharge,Sneezing,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Frequent Urination,Sneezing,,2 weeks,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Sneezing,Loss of Appetite,,5 days,Feline Viral Rhinotracheitis
+Cat,Bad Breath,Eye Discharge,Sneezing,Drooling,4 days,Feline Viral Rhinotracheitis
+Cat,Skin Lesions,Eye Discharge,Sneezing,Lethargy,1 month,Feline Viral Rhinotracheitis
+Cat,Sneezing,Excessive Thirst,Eye Discharge,,5 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Fever,Eye Discharge,,2 days,Feline Viral Rhinotracheitis
+Cat,Sneezing,Eye Discharge,,,5 days,Feline Viral Rhinotracheitis
+Cat,Eye Discharge,Abdominal Pain,Sneezing,,1 day,Feline Viral Rhinotracheitis
+Cat,Coughing,Sneezing,Hair Loss,Eye Discharge,3 days,Feline Viral Rhinotracheitis
+Cat,Fever,Lethargy,Skin Lesions,,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,6 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Drooling,,5 days,Feline Leukemia Virus
+Cat,Excessive Thirst,Fever,Lethargy,Red Eyes,5 days,Feline Leukemia Virus
+Cat,Lethargy,Bad Breath,Excessive Thirst,Fever,5 days,Feline Leukemia Virus
+Cat,Jaundice,Fever,Lethargy,,2 weeks,Feline Leukemia Virus
+Cat,Fever,Lethargy,Red Eyes,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Fever,Red Eyes,Jaundice,6 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 month,Feline Leukemia Virus
+Cat,Lethargy,Coughing,Fever,Red Eyes,1 week,Feline Leukemia Virus
+Cat,Lethargy,Hair Loss,Fever,Scratching,2 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 day,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 week,Feline Leukemia Virus
+Cat,Lethargy,Scratching,Fever,,2 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Red Eyes,,1 day,Feline Leukemia Virus
+Cat,Lethargy,Coughing,Fever,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Diarrhea,Fever,,2 weeks,Feline Leukemia Virus
+Cat,Skin Lesions,Lethargy,Fever,,5 days,Feline Leukemia Virus
+Cat,Skin Lesions,Lethargy,Fever,Red Eyes,2 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,4 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,5 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Skin Lesions,Coughing,2 weeks,Feline Leukemia Virus
+Cat,Fever,Itching,Weight Loss,Lethargy,4 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Red Eyes,,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Abdominal Pain,Coughing,5 days,Feline Leukemia Virus
+Cat,Fever,Eye Discharge,Lethargy,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Vomiting,Sneezing,1 month,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,6 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Skin Lesions,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,6 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Excessive Thirst,Jaundice,2 days,Feline Leukemia Virus
+Cat,Lethargy,Diarrhea,Fever,Jaundice,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 day,Feline Leukemia Virus
+Cat,Coughing,Fever,Lethargy,,1 week,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,2 weeks,Feline Leukemia Virus
+Cat,Skin Lesions,Lethargy,Fever,Jaundice,4 days,Feline Leukemia Virus
+Cat,Lethargy,Abdominal Pain,Vomiting,Fever,2 weeks,Feline Leukemia Virus
+Cat,Drooling,Fever,Coughing,Lethargy,5 days,Feline Leukemia Virus
+Cat,Itching,Fever,Lethargy,,3 days,Feline Leukemia Virus
+Cat,Frequent Urination,Fever,Excessive Thirst,Lethargy,1 month,Feline Leukemia Virus
+Cat,Lethargy,Coughing,Fever,,2 weeks,Feline Leukemia Virus
+Cat,Itching,Lethargy,Fever,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Fever,Excessive Thirst,,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,5 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 week,Feline Leukemia Virus
+Cat,Fever,Sneezing,Lethargy,Scratching,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,6 days,Feline Leukemia Virus
+Cat,Eye Discharge,Abdominal Pain,Lethargy,Fever,3 days,Feline Leukemia Virus
+Cat,Fever,Vomiting,Lethargy,,2 weeks,Feline Leukemia Virus
+Cat,Fever,Drooling,Loss of Appetite,Lethargy,5 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,6 days,Feline Leukemia Virus
+Cat,Fever,Loss of Appetite,Skin Lesions,Lethargy,6 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Bad Breath,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Jaundice,,4 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,3 days,Feline Leukemia Virus
+Cat,Skin Lesions,Fever,Lethargy,,4 days,Feline Leukemia Virus
+Cat,Fever,Drooling,Lethargy,,2 days,Feline Leukemia Virus
+Cat,Itching,Fever,Frequent Urination,Lethargy,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,3 days,Feline Leukemia Virus
+Cat,Weight Loss,Lethargy,Fever,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Frequent Urination,Fever,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Itching,,1 day,Feline Leukemia Virus
+Cat,Bad Breath,Loss of Appetite,Lethargy,Fever,1 week,Feline Leukemia Virus
+Cat,Lethargy,Sneezing,Fever,,5 days,Feline Leukemia Virus
+Cat,Eye Discharge,Fever,Lethargy,Red Eyes,6 days,Feline Leukemia Virus
+Cat,Frequent Urination,Lethargy,Fever,,1 month,Feline Leukemia Virus
+Cat,Frequent Urination,Abdominal Pain,Lethargy,Fever,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 day,Feline Leukemia Virus
+Cat,Skin Lesions,Lethargy,Jaundice,Fever,1 day,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,2 days,Feline Leukemia Virus
+Cat,Jaundice,Lethargy,Fever,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 day,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,5 days,Feline Leukemia Virus
+Cat,Sneezing,Drooling,Lethargy,Fever,4 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 week,Feline Leukemia Virus
+Cat,Bad Breath,Fever,Diarrhea,Lethargy,6 days,Feline Leukemia Virus
+Cat,Lethargy,Frequent Urination,Fever,Vomiting,6 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Bad Breath,,2 weeks,Feline Leukemia Virus
+Cat,Hair Loss,Lethargy,Drooling,Fever,4 days,Feline Leukemia Virus
+Cat,Abdominal Pain,Lethargy,Fever,,5 days,Feline Leukemia Virus
+Cat,Abdominal Pain,Lethargy,Vomiting,Fever,4 days,Feline Leukemia Virus
+Cat,Lethargy,Skin Lesions,Fever,Hair Loss,3 days,Feline Leukemia Virus
+Cat,Hair Loss,Lethargy,Fever,Weight Loss,3 days,Feline Leukemia Virus
+Cat,Coughing,Lethargy,Skin Lesions,Fever,1 day,Feline Leukemia Virus
+Cat,Excessive Thirst,Vomiting,Fever,Lethargy,1 week,Feline Leukemia Virus
+Cat,Fever,Drooling,Lethargy,Bad Breath,6 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Jaundice,,5 days,Feline Leukemia Virus
+Cat,Red Eyes,Lethargy,Fever,Loss of Appetite,2 days,Feline Leukemia Virus
+Cat,Fever,Drooling,Lethargy,Abdominal Pain,6 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,3 days,Feline Leukemia Virus
+Cat,Fever,Red Eyes,Lethargy,Loss of Appetite,1 week,Feline Leukemia Virus
+Cat,Fever,Weight Loss,Lethargy,,1 day,Feline Leukemia Virus
+Cat,Vomiting,Jaundice,Lethargy,Fever,5 days,Feline Leukemia Virus
+Cat,Weight Loss,Fever,Lethargy,,2 days,Feline Leukemia Virus
+Cat,Hair Loss,Lethargy,Fever,Bad Breath,3 days,Feline Leukemia Virus
+Cat,Lethargy,Hair Loss,Scratching,Fever,1 week,Feline Leukemia Virus
+Cat,Lethargy,Fever,Sneezing,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,5 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,5 days,Feline Leukemia Virus
+Cat,Lethargy,Abdominal Pain,Fever,,1 day,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Eye Discharge,Hair Loss,Fever,1 week,Feline Leukemia Virus
+Cat,Excessive Thirst,Lethargy,Abdominal Pain,Fever,1 month,Feline Leukemia Virus
+Cat,Lethargy,Sneezing,Fever,Jaundice,5 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,6 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,5 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Coughing,Sneezing,3 days,Feline Leukemia Virus
+Cat,Itching,Fever,Jaundice,Lethargy,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,3 days,Feline Leukemia Virus
+Cat,Hair Loss,Fever,Coughing,Lethargy,5 days,Feline Leukemia Virus
+Cat,Fever,Coughing,Lethargy,,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,Scratching,,6 days,Feline Leukemia Virus
+Cat,Eye Discharge,Coughing,Lethargy,Fever,1 week,Feline Leukemia Virus
+Cat,Lethargy,Sneezing,Fever,,6 days,Feline Leukemia Virus
+Cat,Itching,Fever,Lethargy,,1 day,Feline Leukemia Virus
+Cat,Fever,Skin Lesions,Lethargy,,6 days,Feline Leukemia Virus
+Cat,Bad Breath,Lethargy,Fever,,3 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Loss of Appetite,Vomiting,1 month,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 month,Feline Leukemia Virus
+Cat,Abdominal Pain,Lethargy,Fever,Coughing,1 day,Feline Leukemia Virus
+Cat,Bad Breath,Fever,Lethargy,Drooling,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,4 days,Feline Leukemia Virus
+Cat,Eye Discharge,Lethargy,Fever,,1 month,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,4 days,Feline Leukemia Virus
+Cat,Coughing,Scratching,Fever,Lethargy,2 weeks,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 month,Feline Leukemia Virus
+Cat,Lethargy,Fever,Diarrhea,,1 day,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Frequent Urination,Fever,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Weight Loss,Fever,,3 days,Feline Leukemia Virus
+Cat,Hair Loss,Lethargy,Vomiting,Fever,3 days,Feline Leukemia Virus
+Cat,Itching,Fever,Lethargy,Bad Breath,6 days,Feline Leukemia Virus
+Cat,Weight Loss,Fever,Lethargy,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,5 days,Feline Leukemia Virus
+Cat,Scratching,Fever,Weight Loss,Lethargy,6 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,Red Eyes,,2 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Red Eyes,,2 weeks,Feline Leukemia Virus
+Cat,Skin Lesions,Lethargy,Fever,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,2 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,2 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,Excessive Thirst,,3 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,2 weeks,Feline Leukemia Virus
+Cat,Bad Breath,Abdominal Pain,Fever,Lethargy,4 days,Feline Leukemia Virus
+Cat,Sneezing,Lethargy,Scratching,Fever,2 days,Feline Leukemia Virus
+Cat,Fever,Eye Discharge,Skin Lesions,Lethargy,1 month,Feline Leukemia Virus
+Cat,Lethargy,Loss of Appetite,Frequent Urination,Fever,1 day,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,5 days,Feline Leukemia Virus
+Cat,Frequent Urination,Lethargy,Weight Loss,Fever,1 month,Feline Leukemia Virus
+Cat,Lethargy,Fever,Coughing,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Fever,Vomiting,,2 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 day,Feline Leukemia Virus
+Cat,Vomiting,Abdominal Pain,Lethargy,Fever,1 month,Feline Leukemia Virus
+Cat,Lethargy,Fever,Bad Breath,,6 days,Feline Leukemia Virus
+Cat,Fever,Jaundice,Bad Breath,Lethargy,1 day,Feline Leukemia Virus
+Cat,Fever,Lethargy,Coughing,Bad Breath,5 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,2 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 month,Feline Leukemia Virus
+Cat,Lethargy,Weight Loss,Skin Lesions,Fever,2 days,Feline Leukemia Virus
+Cat,Fever,Diarrhea,Loss of Appetite,Lethargy,3 days,Feline Leukemia Virus
+Cat,Lethargy,Coughing,Fever,Drooling,2 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 day,Feline Leukemia Virus
+Cat,Sneezing,Fever,Lethargy,Red Eyes,5 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,1 week,Feline Leukemia Virus
+Cat,Hair Loss,Skin Lesions,Fever,Lethargy,1 month,Feline Leukemia Virus
+Cat,Fever,Drooling,Lethargy,Weight Loss,1 day,Feline Leukemia Virus
+Cat,Bad Breath,Lethargy,Fever,,3 days,Feline Leukemia Virus
+Cat,Abdominal Pain,Excessive Thirst,Lethargy,Fever,1 day,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,3 days,Feline Leukemia Virus
+Cat,Fever,Red Eyes,Lethargy,,1 month,Feline Leukemia Virus
+Cat,Bad Breath,Jaundice,Fever,Lethargy,1 month,Feline Leukemia Virus
+Cat,Fever,Scratching,Lethargy,,6 days,Feline Leukemia Virus
+Cat,Fever,Bad Breath,Lethargy,,5 days,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,2 weeks,Feline Leukemia Virus
+Cat,Lethargy,Drooling,Fever,Vomiting,1 week,Feline Leukemia Virus
+Cat,Lethargy,Frequent Urination,Fever,,1 week,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,4 days,Feline Leukemia Virus
+Cat,Lethargy,Coughing,Fever,,3 days,Feline Leukemia Virus
+Cat,Fever,Bad Breath,Lethargy,Scratching,2 weeks,Feline Leukemia Virus
+Cat,Itching,Fever,Lethargy,,2 weeks,Feline Leukemia Virus
+Cat,Eye Discharge,Fever,Diarrhea,Lethargy,1 month,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,2 days,Feline Leukemia Virus
+Cat,Abdominal Pain,Fever,Lethargy,,1 month,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,1 day,Feline Leukemia Virus
+Cat,Lethargy,Fever,,,5 days,Feline Leukemia Virus
+Cat,Lethargy,Excessive Thirst,Fever,Eye Discharge,4 days,Feline Leukemia Virus
+Cat,Weight Loss,Fever,Lethargy,,4 days,Feline Leukemia Virus
+Cat,Fever,Lethargy,,,4 days,Feline Leukemia Virus
+Cat,Hair Loss,Fever,Lethargy,,5 days,Feline Leukemia Virus
+Cat,Scratching,Lethargy,Fever,Sneezing,1 day,Feline Leukemia Virus
+Cat,Fever,Lethargy,Excessive Thirst,,2 days,Feline Leukemia Virus
+Cat,Fever,Eye Discharge,Abdominal Pain,Vomiting,2 days,Pancreatitis
+Cat,Hair Loss,Abdominal Pain,Vomiting,Jaundice,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 week,Pancreatitis
+Cat,Skin Lesions,Vomiting,Abdominal Pain,,4 days,Pancreatitis
+Cat,Red Eyes,Abdominal Pain,Vomiting,Scratching,1 month,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,2 weeks,Pancreatitis
+Cat,Vomiting,Drooling,Abdominal Pain,,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Eye Discharge,Vomiting,,6 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 week,Pancreatitis
+Cat,Loss of Appetite,Vomiting,Eye Discharge,Abdominal Pain,1 month,Pancreatitis
+Cat,Lethargy,Vomiting,Abdominal Pain,Itching,2 days,Pancreatitis
+Cat,Abdominal Pain,Hair Loss,Vomiting,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Skin Lesions,,2 days,Pancreatitis
+Cat,Frequent Urination,Abdominal Pain,Vomiting,,3 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Drooling,,2 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,6 days,Pancreatitis
+Cat,Vomiting,Eye Discharge,Weight Loss,Abdominal Pain,2 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Lethargy,,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Loss of Appetite,Fever,4 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Lethargy,,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Drooling,Red Eyes,1 month,Pancreatitis
+Cat,Lethargy,Abdominal Pain,Vomiting,,6 days,Pancreatitis
+Cat,Lethargy,Abdominal Pain,Vomiting,,1 month,Pancreatitis
+Cat,Vomiting,Eye Discharge,Abdominal Pain,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Drooling,Vomiting,Abdominal Pain,,6 days,Pancreatitis
+Cat,Weight Loss,Vomiting,Abdominal Pain,,2 weeks,Pancreatitis
+Cat,Weight Loss,Abdominal Pain,Vomiting,Scratching,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,5 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 month,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Lethargy,,1 month,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 month,Pancreatitis
+Cat,Skin Lesions,Weight Loss,Vomiting,Abdominal Pain,1 month,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Drooling,,1 month,Pancreatitis
+Cat,Vomiting,Bad Breath,Abdominal Pain,Scratching,1 day,Pancreatitis
+Cat,Sneezing,Loss of Appetite,Vomiting,Abdominal Pain,6 days,Pancreatitis
+Cat,Abdominal Pain,Fever,Vomiting,,1 month,Pancreatitis
+Cat,Abdominal Pain,Itching,Vomiting,Excessive Thirst,1 day,Pancreatitis
+Cat,Abdominal Pain,Drooling,Vomiting,,2 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 week,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,5 days,Pancreatitis
+Cat,Abdominal Pain,Fever,Drooling,Vomiting,5 days,Pancreatitis
+Cat,Coughing,Vomiting,Abdominal Pain,,1 month,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Fever,Diarrhea,3 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,4 days,Pancreatitis
+Cat,Abdominal Pain,Sneezing,Vomiting,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Jaundice,Bad Breath,1 week,Pancreatitis
+Cat,Fever,Abdominal Pain,Vomiting,Frequent Urination,5 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 day,Pancreatitis
+Cat,Abdominal Pain,Skin Lesions,Vomiting,,6 days,Pancreatitis
+Cat,Vomiting,Sneezing,Abdominal Pain,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,5 days,Pancreatitis
+Cat,Abdominal Pain,Excessive Thirst,Vomiting,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,2 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 month,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,2 weeks,Pancreatitis
+Cat,Bad Breath,Vomiting,Drooling,Abdominal Pain,2 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,6 days,Pancreatitis
+Cat,Bad Breath,Vomiting,Abdominal Pain,,1 week,Pancreatitis
+Cat,Frequent Urination,Abdominal Pain,Vomiting,,1 month,Pancreatitis
+Cat,Abdominal Pain,Sneezing,Vomiting,,1 month,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Skin Lesions,Diarrhea,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Sneezing,Hair Loss,5 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Fever,,2 days,Pancreatitis
+Cat,Drooling,Vomiting,Abdominal Pain,,2 weeks,Pancreatitis
+Cat,Vomiting,Lethargy,Abdominal Pain,,1 month,Pancreatitis
+Cat,Diarrhea,Abdominal Pain,Vomiting,,2 days,Pancreatitis
+Cat,Itching,Sneezing,Vomiting,Abdominal Pain,3 days,Pancreatitis
+Cat,Lethargy,Vomiting,Abdominal Pain,,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Diarrhea,Vomiting,,1 month,Pancreatitis
+Cat,Abdominal Pain,Skin Lesions,Sneezing,Vomiting,1 month,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,3 days,Pancreatitis
+Cat,Vomiting,Bad Breath,Abdominal Pain,,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Eye Discharge,,1 day,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 month,Pancreatitis
+Cat,Diarrhea,Vomiting,Eye Discharge,Abdominal Pain,4 days,Pancreatitis
+Cat,Vomiting,Skin Lesions,Abdominal Pain,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Coughing,Excessive Thirst,1 week,Pancreatitis
+Cat,Abdominal Pain,Drooling,Vomiting,,4 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Lethargy,,2 weeks,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Frequent Urination,Vomiting,Itching,Abdominal Pain,4 days,Pancreatitis
+Cat,Vomiting,Frequent Urination,Weight Loss,Abdominal Pain,2 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,3 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 month,Pancreatitis
+Cat,Scratching,Vomiting,Abdominal Pain,Diarrhea,2 weeks,Pancreatitis
+Cat,Vomiting,Drooling,Abdominal Pain,,1 month,Pancreatitis
+Cat,Vomiting,Bad Breath,Abdominal Pain,Coughing,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,3 days,Pancreatitis
+Cat,Vomiting,Jaundice,Abdominal Pain,Itching,3 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 month,Pancreatitis
+Cat,Abdominal Pain,Frequent Urination,Fever,Vomiting,2 weeks,Pancreatitis
+Cat,Skin Lesions,Vomiting,Abdominal Pain,Coughing,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,4 days,Pancreatitis
+Cat,Drooling,Abdominal Pain,Vomiting,,2 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,5 days,Pancreatitis
+Cat,Itching,Vomiting,Excessive Thirst,Abdominal Pain,2 days,Pancreatitis
+Cat,Bad Breath,Itching,Vomiting,Abdominal Pain,1 week,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 month,Pancreatitis
+Cat,Frequent Urination,Vomiting,Sneezing,Abdominal Pain,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,2 weeks,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Weight Loss,,1 month,Pancreatitis
+Cat,Vomiting,Fever,Abdominal Pain,,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 week,Pancreatitis
+Cat,Abdominal Pain,Drooling,Vomiting,Skin Lesions,5 days,Pancreatitis
+Cat,Drooling,Abdominal Pain,Frequent Urination,Vomiting,4 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Loss of Appetite,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Loss of Appetite,Jaundice,1 day,Pancreatitis
+Cat,Itching,Skin Lesions,Abdominal Pain,Vomiting,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Coughing,,2 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Lethargy,,1 month,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 week,Pancreatitis
+Cat,Fever,Eye Discharge,Vomiting,Abdominal Pain,2 weeks,Pancreatitis
+Cat,Loss of Appetite,Vomiting,Abdominal Pain,,1 week,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Itching,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Scratching,,2 weeks,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 week,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,6 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,3 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,3 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Coughing,,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,1 week,Pancreatitis
+Cat,Abdominal Pain,Jaundice,Itching,Vomiting,3 days,Pancreatitis
+Cat,Frequent Urination,Vomiting,Abdominal Pain,,1 month,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Loss of Appetite,,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Hair Loss,Skin Lesions,1 week,Pancreatitis
+Cat,Lethargy,Vomiting,Abdominal Pain,Bad Breath,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Coughing,,4 days,Pancreatitis
+Cat,Vomiting,Bad Breath,Abdominal Pain,Fever,3 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Red Eyes,,6 days,Pancreatitis
+Cat,Bad Breath,Abdominal Pain,Vomiting,,1 day,Pancreatitis
+Cat,Abdominal Pain,Red Eyes,Vomiting,,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,5 days,Pancreatitis
+Cat,Abdominal Pain,Red Eyes,Vomiting,,2 weeks,Pancreatitis
+Cat,Frequent Urination,Vomiting,Abdominal Pain,,6 days,Pancreatitis
+Cat,Jaundice,Scratching,Abdominal Pain,Vomiting,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,4 days,Pancreatitis
+Cat,Excessive Thirst,Vomiting,Abdominal Pain,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,6 days,Pancreatitis
+Cat,Abdominal Pain,Hair Loss,Sneezing,Vomiting,2 weeks,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Red Eyes,Lethargy,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Loss of Appetite,,1 month,Pancreatitis
+Cat,Vomiting,Fever,Excessive Thirst,Abdominal Pain,1 month,Pancreatitis
+Cat,Red Eyes,Abdominal Pain,Vomiting,,1 week,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,6 days,Pancreatitis
+Cat,Bad Breath,Abdominal Pain,Vomiting,Frequent Urination,4 days,Pancreatitis
+Cat,Loss of Appetite,Abdominal Pain,Vomiting,Drooling,2 weeks,Pancreatitis
+Cat,Itching,Abdominal Pain,Vomiting,Coughing,1 month,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Eye Discharge,,4 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Fever,,5 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,3 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Frequent Urination,,3 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Abdominal Pain,Bad Breath,Vomiting,,1 day,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,2 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,1 day,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,3 days,Pancreatitis
+Cat,Frequent Urination,Abdominal Pain,Hair Loss,Vomiting,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,2 days,Pancreatitis
+Cat,Vomiting,Hair Loss,Coughing,Abdominal Pain,1 day,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Frequent Urination,,5 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Sneezing,Skin Lesions,Abdominal Pain,Vomiting,2 days,Pancreatitis
+Cat,Sneezing,Abdominal Pain,Vomiting,,2 days,Pancreatitis
+Cat,Sneezing,Vomiting,Abdominal Pain,Scratching,1 week,Pancreatitis
+Cat,Bad Breath,Abdominal Pain,Frequent Urination,Vomiting,1 week,Pancreatitis
+Cat,Vomiting,Abdominal Pain,Bad Breath,,2 days,Pancreatitis
+Cat,Abdominal Pain,Itching,Fever,Vomiting,2 days,Pancreatitis
+Cat,Vomiting,Jaundice,Abdominal Pain,Drooling,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Fever,,6 days,Pancreatitis
+Cat,Vomiting,Abdominal Pain,,,6 days,Pancreatitis
+Cat,Hair Loss,Vomiting,Abdominal Pain,,3 days,Pancreatitis
+Cat,Scratching,Abdominal Pain,Vomiting,,1 day,Pancreatitis
+Cat,Vomiting,Loss of Appetite,Abdominal Pain,Lethargy,4 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,,,5 days,Pancreatitis
+Cat,Abdominal Pain,Vomiting,Excessive Thirst,,2 weeks,Pancreatitis
+Cat,Abdominal Pain,Lethargy,Red Eyes,Vomiting,1 day,Pancreatitis
+Cat,Jaundice,Abdominal Pain,Vomiting,Red Eyes,1 day,Pancreatitis
+Cat,Vomiting,Drooling,Loss of Appetite,Abdominal Pain,2 days,Pancreatitis
+Cat,Lethargy,Loss of Appetite,,,2 days,Feline Immunodeficiency Virus
+Cat,Weight Loss,Lethargy,Loss of Appetite,Abdominal Pain,6 days,Feline Immunodeficiency Virus
+Cat,Coughing,Lethargy,Vomiting,Loss of Appetite,6 days,Feline Immunodeficiency Virus
+Cat,Abdominal Pain,Loss of Appetite,Lethargy,,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Itching,Loss of Appetite,Lethargy,,5 days,Feline Immunodeficiency Virus
+Cat,Bad Breath,Loss of Appetite,Lethargy,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Excessive Thirst,Loss of Appetite,Jaundice,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Skin Lesions,Loss of Appetite,Eye Discharge,Lethargy,2 days,Feline Immunodeficiency Virus
+Cat,Itching,Lethargy,Loss of Appetite,Coughing,3 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Abdominal Pain,Drooling,Lethargy,2 weeks,Feline Immunodeficiency Virus
+Cat,Vomiting,Lethargy,Loss of Appetite,Bad Breath,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,3 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Jaundice,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Skin Lesions,Lethargy,Red Eyes,Loss of Appetite,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Scratching,Fever,Lethargy,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Skin Lesions,Lethargy,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Drooling,Jaundice,Lethargy,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Abdominal Pain,Coughing,6 days,Feline Immunodeficiency Virus
+Cat,Frequent Urination,Vomiting,Loss of Appetite,Lethargy,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Diarrhea,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Jaundice,Lethargy,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Abdominal Pain,Sneezing,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,3 days,Feline Immunodeficiency Virus
+Cat,Abdominal Pain,Lethargy,Loss of Appetite,,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,5 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Skin Lesions,Jaundice,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Abdominal Pain,Lethargy,Fever,3 days,Feline Immunodeficiency Virus
+Cat,Vomiting,Lethargy,Loss of Appetite,,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Fever,Lethargy,,2 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Weight Loss,Loss of Appetite,Lethargy,,6 days,Feline Immunodeficiency Virus
+Cat,Fever,Loss of Appetite,Lethargy,,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,5 days,Feline Immunodeficiency Virus
+Cat,Vomiting,Lethargy,Red Eyes,Loss of Appetite,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Scratching,Loss of Appetite,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Abdominal Pain,Red Eyes,Lethargy,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Red Eyes,Frequent Urination,Lethargy,4 days,Feline Immunodeficiency Virus
+Cat,Eye Discharge,Loss of Appetite,Lethargy,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Eye Discharge,Lethargy,Loss of Appetite,,2 weeks,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,3 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Weight Loss,Skin Lesions,Loss of Appetite,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Jaundice,Lethargy,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Hair Loss,Lethargy,,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Sneezing,Lethargy,,2 weeks,Feline Immunodeficiency Virus
+Cat,Itching,Loss of Appetite,Coughing,Lethargy,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,3 days,Feline Immunodeficiency Virus
+Cat,Fever,Lethargy,Loss of Appetite,,3 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Excessive Thirst,Lethargy,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Bad Breath,Lethargy,,5 days,Feline Immunodeficiency Virus
+Cat,Eye Discharge,Lethargy,Loss of Appetite,Diarrhea,6 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,6 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,4 days,Feline Immunodeficiency Virus
+Cat,Jaundice,Lethargy,Loss of Appetite,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Excessive Thirst,Lethargy,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Skin Lesions,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,6 days,Feline Immunodeficiency Virus
+Cat,Fever,Lethargy,Loss of Appetite,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Bad Breath,Lethargy,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Eye Discharge,Lethargy,,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Hair Loss,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Drooling,Lethargy,Excessive Thirst,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Fever,Lethargy,,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,3 days,Feline Immunodeficiency Virus
+Cat,Excessive Thirst,Lethargy,Eye Discharge,Loss of Appetite,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Weight Loss,Lethargy,Hair Loss,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Bad Breath,Frequent Urination,3 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 week,Feline Immunodeficiency Virus
+Cat,Frequent Urination,Loss of Appetite,Lethargy,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,5 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Skin Lesions,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Scratching,,3 days,Feline Immunodeficiency Virus
+Cat,Diarrhea,Loss of Appetite,Lethargy,,1 week,Feline Immunodeficiency Virus
+Cat,Red Eyes,Loss of Appetite,Lethargy,Diarrhea,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Hair Loss,Jaundice,Lethargy,6 days,Feline Immunodeficiency Virus
+Cat,Drooling,Loss of Appetite,Lethargy,Coughing,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,6 days,Feline Immunodeficiency Virus
+Cat,Frequent Urination,Lethargy,Loss of Appetite,,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Abdominal Pain,Lethargy,,5 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Fever,Red Eyes,3 days,Feline Immunodeficiency Virus
+Cat,Red Eyes,Abdominal Pain,Loss of Appetite,Lethargy,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Excessive Thirst,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Jaundice,Red Eyes,Loss of Appetite,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Jaundice,Loss of Appetite,,1 month,Feline Immunodeficiency Virus
+Cat,Jaundice,Loss of Appetite,Lethargy,,1 week,Feline Immunodeficiency Virus
+Cat,Skin Lesions,Loss of Appetite,Lethargy,Abdominal Pain,3 days,Feline Immunodeficiency Virus
+Cat,Diarrhea,Sneezing,Loss of Appetite,Lethargy,2 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Hair Loss,Eye Discharge,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Jaundice,Lethargy,,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Drooling,Frequent Urination,3 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Skin Lesions,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Abdominal Pain,,4 days,Feline Immunodeficiency Virus
+Cat,Sneezing,Loss of Appetite,Scratching,Lethargy,2 weeks,Feline Immunodeficiency Virus
+Cat,Frequent Urination,Loss of Appetite,Drooling,Lethargy,2 days,Feline Immunodeficiency Virus
+Cat,Diarrhea,Loss of Appetite,Itching,Lethargy,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,4 days,Feline Immunodeficiency Virus
+Cat,Bad Breath,Loss of Appetite,Lethargy,,1 week,Feline Immunodeficiency Virus
+Cat,Fever,Coughing,Loss of Appetite,Lethargy,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Skin Lesions,Weight Loss,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Weight Loss,Skin Lesions,Loss of Appetite,1 day,Feline Immunodeficiency Virus
+Cat,Itching,Loss of Appetite,Lethargy,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Excessive Thirst,Loss of Appetite,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Drooling,Loss of Appetite,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Red Eyes,Lethargy,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Weight Loss,Lethargy,,3 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Weight Loss,Eye Discharge,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,3 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Eye Discharge,Lethargy,Frequent Urination,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Abdominal Pain,Lethargy,,3 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Excessive Thirst,Loss of Appetite,,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Sneezing,,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,2 weeks,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Scratching,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Scratching,Loss of Appetite,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Fever,Lethargy,Jaundice,Loss of Appetite,5 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 week,Feline Immunodeficiency Virus
+Cat,Skin Lesions,Abdominal Pain,Loss of Appetite,Lethargy,6 days,Feline Immunodeficiency Virus
+Cat,Bad Breath,Lethargy,Loss of Appetite,Scratching,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Fever,,6 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Bad Breath,,1 month,Feline Immunodeficiency Virus
+Cat,Fever,Loss of Appetite,Lethargy,,1 day,Feline Immunodeficiency Virus
+Cat,Eye Discharge,Lethargy,Loss of Appetite,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Excessive Thirst,Loss of Appetite,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Drooling,Lethargy,,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Fever,Diarrhea,Loss of Appetite,2 weeks,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Diarrhea,Coughing,Lethargy,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,4 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Abdominal Pain,Itching,Lethargy,2 weeks,Feline Immunodeficiency Virus
+Cat,Coughing,Loss of Appetite,Lethargy,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Skin Lesions,Lethargy,Loss of Appetite,Sneezing,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 week,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,1 month,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Skin Lesions,Excessive Thirst,2 days,Feline Immunodeficiency Virus
+Cat,Itching,Loss of Appetite,Scratching,Lethargy,1 day,Feline Immunodeficiency Virus
+Cat,Lethargy,Bad Breath,Loss of Appetite,Sneezing,5 days,Feline Immunodeficiency Virus
+Cat,Hair Loss,Lethargy,Loss of Appetite,,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,Eye Discharge,Scratching,4 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Frequent Urination,Loss of Appetite,,2 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,6 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Hair Loss,Abdominal Pain,Loss of Appetite,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Coughing,Lethargy,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,1 month,Feline Immunodeficiency Virus
+Cat,Frequent Urination,Lethargy,Loss of Appetite,Vomiting,6 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,Red Eyes,,6 days,Feline Immunodeficiency Virus
+Cat,Lethargy,Loss of Appetite,,,5 days,Feline Immunodeficiency Virus
+Cat,Bad Breath,Lethargy,Skin Lesions,Loss of Appetite,1 day,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Jaundice,Lethargy,Sneezing,2 days,Feline Immunodeficiency Virus
+Cat,Loss of Appetite,Lethargy,,,4 days,Feline Immunodeficiency Virus
